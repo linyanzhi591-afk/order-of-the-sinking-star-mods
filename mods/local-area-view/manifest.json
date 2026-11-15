@@ -4,9 +4,9 @@
   "validation": "windows-image-loader-native-callback-equivalence-machine-code-and-installation; game-visual-validation-pending",
   "original_sha256": "978b302fd0952e4ea8d869553aec875d9c635278a7d0f8cdb752f5a797a370aa",
   "toggle_run_sha256": "57537f8c57a5de22d6b684e6efc8ba7d0b0fab5b746306dd84d88c8e9d435e0c",
-  "local_only_sha256": "0406601b05a3ca86d597ba944f279a6dfab294ab741250b4729cdbd26c188208",
-  "combined_sha256": "20e0fc0f250d1bbd36f2a59a208e985f86217c6ccffcf65aeb838956c01c3d39",
-  "payload_sha256": "97afb5f9cd39f616e37ba6b5a7d9e079168bc31bacf6eb6b33c9fbb21ae4ba9e",
+  "local_only_sha256": "a66af9acaf0a83495956d1d93cffd7e9ec9a06503fee15942de3e49245a46305",
+  "combined_sha256": "d393f970d04d603a4cad6433d6085d0b609b119fab751f457a80eef546301e6f",
+  "payload_sha256": "d83c6a0ff780d36662ae68f4ba55c1b26981f54bcc8d0de13fac10bc4fbffbda",
   "legacy_payload_sha256": "d18571355195603fd8280faaf859fab6dc963b088159bcfdd975864c5ab44328",
   "patches": [
     {

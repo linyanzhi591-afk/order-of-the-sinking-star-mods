@@ -15,7 +15,7 @@
     "0x26c4a9"
   ],
   "payload_sha256": "6c80c0848bb21fa7b2467e5546b868794675d2cf5a85647195c8cead62bb93c5",
-  "latest_verified_base_sha256": "8057af6d775bc0a49f9048099b488654bb146e2a63796827012dcf4a9c495216",
+  "latest_verified_base_sha256": "27f88c99999221b81ae0bbab486ecb6e2b5a562bd5e655dc2a26ada9a55dc8da",
   "latest_verified_combination": "奔跑＋俯视 v0.1.9＋高亮 P；粒子与水面资源独立",
   "installation_order": "最后安装；变更其他 mod 前先卸载本 mod",
   "validation": "六组测试通过，包含98毫秒不连发、99毫秒触发、后续33毫秒间隔、松开重置及两种旧版升级；已安装，映像加载及资源哈希通过；实机待验收",

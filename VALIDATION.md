@@ -24,7 +24,7 @@ Version **1.2.0-test**; date **2026-11-15**; target **Steam Build 26466613**.
 
 ## 产物哈希 / Candidate hashes
 
-- 六 mod 主程序：`e4966cdc8774132998987a89404fd58c6785fc9918b439b8049b37235f928232`
+- 六 mod 主程序：`0fc03103d88cd6221a683315a83e2d376475fda0120467b10e4507be7e6801b0`
 - 水面着色器包：`5d532815a792a0be2f50e20aa92c93f9ef077882a3e26d679864644d8717dc78`
 
 ## 验收边界 / Acceptance boundary

@@ -20,12 +20,12 @@ LEGACY_PAYLOAD_SHA = '9be7e35f37c0c8263544d3b9ed95e72fa55396dfb98533aa0de9b7770f
 PAYLOAD_SHA = '6c80c0848bb21fa7b2467e5546b868794675d2cf5a85647195c8cead62bb93c5'
 BASE_HASHES = {'978b302fd0952e4ea8d869553aec875d9c635278a7d0f8cdb752f5a797a370aa': 'Build 26466613 原版',
                '57537f8c57a5de22d6b684e6efc8ba7d0b0fab5b746306dd84d88c8e9d435e0c': 'Build 26466613 奔跑版',
-               '0406601b05a3ca86d597ba944f279a6dfab294ab741250b4729cdbd26c188208': 'Build 26466613 镜头版',
-               '20e0fc0f250d1bbd36f2a59a208e985f86217c6ccffcf65aeb838956c01c3d39': 'Build 26466613 奔跑镜头版',
+               'a66af9acaf0a83495956d1d93cffd7e9ec9a06503fee15942de3e49245a46305': 'Build 26466613 镜头版',
+               'd393f970d04d603a4cad6433d6085d0b609b119fab751f457a80eef546301e6f': 'Build 26466613 奔跑镜头版',
                'f6c4e4133feed452b6a0f1cf7baf833adafe7dff223fc5b55ea40ee4e94afaa0': 'Build 26466613 描边版',
                'a3b79111edc083e0e86709e503bee136010056b874c22752acb7e63ff32e3034': 'Build 26466613 奔跑描边版',
-               '2133383b49b9187bf8db61a0abf88853a15dc8a933092787c4b60f50fb9c0bda': 'Build 26466613 镜头描边版',
-               '8057af6d775bc0a49f9048099b488654bb146e2a63796827012dcf4a9c495216': 'Build 26466613 奔跑镜头描边版'}
+               '4f46121b465819a83550c03270ba6c1c7a6f0cc907b0c0e36c1be97c14d6b873': 'Build 26466613 镜头描边版',
+               '27f88c99999221b81ae0bbab486ecb6e2b5a562bd5e655dc2a26ada9a55dc8da': 'Build 26466613 奔跑镜头描边版'}
 HOOKS = {0x26a5d2: ('world_delta_hook', bytes.fromhex('f30f11057e4a5a00')),
          0x26c4a9: ('world_gate_hook', bytes.fromhex('0f837e020000'))}
 
