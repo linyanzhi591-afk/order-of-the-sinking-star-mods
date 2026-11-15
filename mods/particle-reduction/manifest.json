@@ -1,14 +1,14 @@
 {
-  "version": "0.1.0-test",
-  "build": 26249670,
+  "version": "0.1.1-test",
+  "build": 26466613,
   "file": "data/levels.package",
-  "original_sha256": "d747e5d9b8f540c9c6b90e8e987bd74a8c7f8f2f0672fce189403128f1f3117c",
-  "patched_sha256": "6c5af3666d3998bf5e42162200f9c7d814d8284f9dca6a1ecf898f8f45871a7c",
-  "file_size": 396566252,
+  "original_sha256": "a736bb1c2b6d44b80fb6de5b30a1f93308ebac0d3ead0e7c022b58a0eee47314",
+  "patched_sha256": "330a9d02c72cddfd9dad7ae4b3f3cad3ab72bc6a62171d9c8aebb0aae8865589",
+  "file_size": 400800466,
   "environment_factor": 0.5,
-  "parsed_entities": 1218443,
+  "parsed_entities": 1231402,
   "summary": {
-    "环境装饰粒子减半": 563,
+    "环境装饰粒子减半": 570,
     "移除火焰附属粒子": 75,
     "移除光束附属粒子": 13
   },
@@ -3927,6 +3927,97 @@
       "reason": "环境装饰粒子减半",
       "old_pps": 32.0,
       "new_pps": 16.0,
+      "fields": [
+        "particles_per_second"
+      ]
+    },
+    {
+      "entry": "data-common/menu_heroes3_a.entities",
+      "entity_id": 99614726,
+      "name": "ambient sand",
+      "groups": [],
+      "texture": "contrail",
+      "reason": "环境装饰粒子减半",
+      "old_pps": 256.0,
+      "new_pps": 128.0,
+      "fields": [
+        "particles_per_second"
+      ]
+    },
+    {
+      "entry": "data-common/menu_metamirrors_a.entities",
+      "entity_id": 105906574,
+      "name": "firefly scattered",
+      "groups": [],
+      "texture": "particle_butterfly",
+      "reason": "环境装饰粒子减半",
+      "old_pps": 0.5,
+      "new_pps": 0.25,
+      "fields": [
+        "particles_per_second"
+      ]
+    },
+    {
+      "entry": "data-common/menu_metamirrors_a.entities",
+      "entity_id": 105907155,
+      "name": "firefly scattered",
+      "groups": [],
+      "texture": "particle_butterfly",
+      "reason": "环境装饰粒子减半",
+      "old_pps": 0.5,
+      "new_pps": 0.25,
+      "fields": [
+        "particles_per_second"
+      ]
+    },
+    {
+      "entry": "data-common/menu_metamirrors_a.entities",
+      "entity_id": 105907156,
+      "name": "firefly scattered",
+      "groups": [],
+      "texture": "particle_butterfly",
+      "reason": "环境装饰粒子减半",
+      "old_pps": 0.5,
+      "new_pps": 0.25,
+      "fields": [
+        "particles_per_second"
+      ]
+    },
+    {
+      "entry": "data-common/menu_metamirrors_a.entities",
+      "entity_id": 83886099,
+      "name": "firefly scattered",
+      "groups": [],
+      "texture": "particle_butterfly",
+      "reason": "环境装饰粒子减半",
+      "old_pps": 0.5,
+      "new_pps": 0.25,
+      "fields": [
+        "particles_per_second"
+      ]
+    },
+    {
+      "entry": "data-common/menu_metamirrors_a.entities",
+      "entity_id": 83886327,
+      "name": "firefly scattered",
+      "groups": [],
+      "texture": "particle_butterfly",
+      "reason": "环境装饰粒子减半",
+      "old_pps": 0.5,
+      "new_pps": 0.25,
+      "fields": [
+        "particles_per_second"
+      ]
+    },
+    {
+      "entry": "data-common/menu_metamirrors_a.entities",
+      "entity_id": 83886328,
+      "name": "firefly scattered",
+      "groups": [],
+      "texture": "particle_butterfly",
+      "reason": "环境装饰粒子减半",
+      "old_pps": 0.5,
+      "new_pps": 0.25,
       "fields": [
         "particles_per_second"
       ]
@@ -8639,6 +8730,86 @@
       "reason": "保留环境突发发射"
     },
     {
+      "entry": "data-common/menu_combo_heroes_stones_b.entities",
+      "entity_id": 105906615,
+      "reason": "保留环境突发发射"
+    },
+    {
+      "entry": "data-common/menu_combo_heroes_stones_b.entities",
+      "entity_id": 105906625,
+      "reason": "保留环境突发发射"
+    },
+    {
+      "entry": "data-common/menu_combo_heroes_stones_b.entities",
+      "entity_id": 105906646,
+      "reason": "保留环境突发发射"
+    },
+    {
+      "entry": "data-common/menu_combo_heroes_stones_b.entities",
+      "entity_id": 105906703,
+      "reason": "保留环境突发发射"
+    },
+    {
+      "entry": "data-common/menu_combo_heroes_stones_b.entities",
+      "entity_id": 105906710,
+      "reason": "保留环境突发发射"
+    },
+    {
+      "entry": "data-common/menu_combo_heroes_stones_b.entities",
+      "entity_id": 105906713,
+      "reason": "保留环境突发发射"
+    },
+    {
+      "entry": "data-common/menu_combo_heroes_stones_b.entities",
+      "entity_id": 152043697,
+      "reason": "保留环境突发发射"
+    },
+    {
+      "entry": "data-common/menu_combo_heroes_stones_b.entities",
+      "entity_id": 152043739,
+      "reason": "保留环境突发发射"
+    },
+    {
+      "entry": "data-common/menu_combo_heroes_stones_b.entities",
+      "entity_id": 152043602,
+      "reason": "保留环境突发发射"
+    },
+    {
+      "entry": "data-common/menu_combo_heroes_stones_b.entities",
+      "entity_id": 99614774,
+      "reason": "保留环境突发发射"
+    },
+    {
+      "entry": "data-common/menu_combo_heroes_stones_b.entities",
+      "entity_id": 99614749,
+      "reason": "保留环境突发发射"
+    },
+    {
+      "entry": "data-common/menu_combo_heroes_stones_b.entities",
+      "entity_id": 99614760,
+      "reason": "保留环境突发发射"
+    },
+    {
+      "entry": "data-common/menu_combo_heroes_stones_b.entities",
+      "entity_id": 99614764,
+      "reason": "保留环境突发发射"
+    },
+    {
+      "entry": "data-common/menu_combo_heroes_stones_b.entities",
+      "entity_id": 99614766,
+      "reason": "保留环境突发发射"
+    },
+    {
+      "entry": "data-common/menu_combo_heroes_stones_b.entities",
+      "entity_id": 99614772,
+      "reason": "保留环境突发发射"
+    },
+    {
+      "entry": "data-common/menu_heroes3_a.entities",
+      "entity_id": 99614726,
+      "reason": "保留环境突发发射"
+    },
+    {
       "entry": "data-common/one_vs_three.entities",
       "entity_id": 99614723,
       "reason": "生成率字段省略，保守跳过"
@@ -8726,7 +8897,7 @@
   ],
   "patches": [
     {
-      "offset": 1819124,
+      "offset": 1819160,
       "before": "0000c842",
       "after": "00004842",
       "entry": "data-common/3d_intro_vanilla.entities",
@@ -8734,7 +8905,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 1891575,
+      "offset": 1891611,
       "before": "00000041",
       "after": "00008040",
       "entry": "data-common/3d_intro_vanilla.entities",
@@ -8742,7 +8913,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 2168087,
+      "offset": 2168135,
       "before": "0000c041",
       "after": "00004041",
       "entry": "data-common/3wc_into_forest_v7.entities",
@@ -8750,7 +8921,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 2956627,
+      "offset": 2956736,
       "before": "00000042",
       "after": "00008041",
       "entry": "data-common/3wcn_shm_dragon_lily.entities",
@@ -8758,7 +8929,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 3116803,
+      "offset": 3116924,
       "before": "0000c041",
       "after": "00004041",
       "entry": "data-common/3wcn_stonehenge.entities",
@@ -8766,7 +8937,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 4318784,
+      "offset": 4323404,
       "before": "01007041",
       "after": "0100f040",
       "entry": "data-common/a_wiz_out_of_water.entities",
@@ -8774,7 +8945,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 4320090,
+      "offset": 4324710,
       "before": "00004041",
       "after": "0000c040",
       "entry": "data-common/a_wiz_out_of_water.entities",
@@ -8782,7 +8953,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 4321374,
+      "offset": 4325994,
       "before": "00004041",
       "after": "0000c040",
       "entry": "data-common/a_wiz_out_of_water.entities",
@@ -8790,7 +8961,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 4322680,
+      "offset": 4327300,
       "before": "00004041",
       "after": "0000c040",
       "entry": "data-common/a_wiz_out_of_water.entities",
@@ -8798,7 +8969,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 5789204,
+      "offset": 5793884,
       "before": "00000041",
       "after": "00008040",
       "entry": "data-common/aggro_maze.entities",
@@ -8806,7 +8977,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 5790537,
+      "offset": 5795217,
       "before": "0000003f",
       "after": "0000803e",
       "entry": "data-common/aggro_maze.entities",
@@ -8814,7 +8985,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 5792010,
+      "offset": 5796690,
       "before": "0000003f",
       "after": "0000803e",
       "entry": "data-common/aggro_maze.entities",
@@ -8822,7 +8993,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 5793483,
+      "offset": 5798163,
       "before": "0000003f",
       "after": "0000803e",
       "entry": "data-common/aggro_maze.entities",
@@ -8830,7 +9001,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 6006265,
+      "offset": 6010945,
       "before": "00000041",
       "after": "00008040",
       "entry": "data-common/aggro_which0.entities",
@@ -8838,7 +9009,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 6657266,
+      "offset": 6662002,
       "before": "00002041",
       "after": "0000a040",
       "entry": "data-common/all_out_goblin_war.entities",
@@ -8846,7 +9017,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 6798417,
+      "offset": 6803153,
       "before": "00002041",
       "after": "0000a040",
       "entry": "data-common/all_out_goblin_war.entities",
@@ -8854,7 +9025,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 6799756,
+      "offset": 6804492,
       "before": "00002041",
       "after": "0000a040",
       "entry": "data-common/all_out_goblin_war.entities",
@@ -8862,7 +9033,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 6949814,
+      "offset": 6954550,
       "before": "00002041",
       "after": "0000a040",
       "entry": "data-common/all_out_goblin_war.entities",
@@ -8870,7 +9041,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 7008703,
+      "offset": 7013439,
       "before": "0000a040",
       "after": "00002040",
       "entry": "data-common/all_out_goblin_war.entities",
@@ -8878,7 +9049,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 7339040,
+      "offset": 7343788,
       "before": "00000042",
       "after": "00008041",
       "entry": "data-common/all_together_now.entities",
@@ -8886,7 +9057,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 7340108,
+      "offset": 7344856,
       "before": "00000042",
       "after": "00008041",
       "entry": "data-common/all_together_now.entities",
@@ -8894,7 +9065,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 9971478,
+      "offset": 9976226,
       "before": "00008041",
       "after": "00000041",
       "entry": "data-common/annoying_orange_v3.entities",
@@ -8902,7 +9073,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 11288658,
+      "offset": 11280254,
       "before": "00002041",
       "after": "0000a040",
       "entry": "data-common/army_v5.entities",
@@ -8910,7 +9081,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 11403942,
+      "offset": 11395538,
       "before": "0000003f",
       "after": "0000803e",
       "entry": "data-common/army_v5.entities",
@@ -8918,7 +9089,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 11405371,
+      "offset": 11396967,
       "before": "0000003f",
       "after": "0000803e",
       "entry": "data-common/army_v5.entities",
@@ -8926,7 +9097,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 11406800,
+      "offset": 11398396,
       "before": "0000003f",
       "after": "0000803e",
       "entry": "data-common/army_v5.entities",
@@ -8934,7 +9105,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 11813680,
+      "offset": 11805288,
       "before": "0000803f",
       "after": "0000003f",
       "entry": "data-common/assassins_creed.entities",
@@ -8942,7 +9113,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 11815054,
+      "offset": 11806662,
       "before": "00002041",
       "after": "0000a040",
       "entry": "data-common/assassins_creed.entities",
@@ -8950,7 +9121,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 13247528,
+      "offset": 13239184,
       "before": "00004040",
       "after": "0000c03f",
       "entry": "data-common/bard_movable_island.entities",
@@ -8958,7 +9129,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 13248812,
+      "offset": 13240468,
       "before": "00004040",
       "after": "0000c03f",
       "entry": "data-common/bard_movable_island.entities",
@@ -8966,7 +9137,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 13771140,
+      "offset": 13762808,
       "before": "00004040",
       "after": "0000c03f",
       "entry": "data-common/bard_movable_island2.entities",
@@ -8974,7 +9145,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 13772424,
+      "offset": 13764092,
       "before": "00004040",
       "after": "0000c03f",
       "entry": "data-common/bard_movable_island2.entities",
@@ -8982,7 +9153,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 13773708,
+      "offset": 13765376,
       "before": "00004040",
       "after": "0000c03f",
       "entry": "data-common/bard_movable_island2.entities",
@@ -8990,7 +9161,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 15118528,
+      "offset": 15110244,
       "before": "00000042",
       "after": "00008041",
       "entry": "data-common/bard_stack_intro.entities",
@@ -8998,7 +9169,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 20760128,
+      "offset": 20751985,
       "before": "0000c041",
       "after": "00004041",
       "entry": "data-common/bitstring_small.entities",
@@ -9006,7 +9177,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 20767807,
+      "offset": 20759696,
       "before": "00004040",
       "after": "0000c03f",
       "entry": "data-common/bitstring_small.entities",
@@ -9014,7 +9185,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 20877477,
+      "offset": 20869378,
       "before": "0000c041",
       "after": "00004041",
       "entry": "data-common/blind_spot_v2.entities",
@@ -9022,7 +9193,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 20903821,
+      "offset": 20895722,
       "before": "00000042",
       "after": "00008041",
       "entry": "data-common/blind_spot_v2.entities",
@@ -9030,7 +9201,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 20905300,
+      "offset": 20897201,
       "before": "00000042",
       "after": "00008041",
       "entry": "data-common/blind_spot_v2.entities",
@@ -9038,7 +9209,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 21176179,
+      "offset": 21168092,
       "before": "00008040",
       "after": "00000040",
       "entry": "data-common/blocking_issue.entities",
@@ -9046,7 +9217,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 21489575,
+      "offset": 21481525,
       "before": "00008041",
       "after": "00000041",
       "entry": "data-common/blue_revolution_v2.entities",
@@ -9054,7 +9225,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 21829422,
+      "offset": 21821384,
       "before": "00004040",
       "after": "0000c03f",
       "entry": "data-common/boat_priest_v3.entities",
@@ -9062,7 +9233,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 21830706,
+      "offset": 21822668,
       "before": "00004040",
       "after": "0000c03f",
       "entry": "data-common/boat_priest_v3.entities",
@@ -9070,7 +9241,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 21832305,
+      "offset": 21824267,
       "before": "00004040",
       "after": "0000c03f",
       "entry": "data-common/boat_priest_v3.entities",
@@ -9078,7 +9249,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 21833589,
+      "offset": 21825551,
       "before": "00004040",
       "after": "0000c03f",
       "entry": "data-common/boat_priest_v3.entities",
@@ -9086,7 +9257,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 22297599,
+      "offset": 22289573,
       "before": "0000c042",
       "after": "00004042",
       "entry": "data-common/bon_voyage.entities",
@@ -9094,7 +9265,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 23958677,
+      "offset": 23950687,
       "before": "0000a041",
       "after": "00002041",
       "entry": "data-common/bottom_adjust.entities",
@@ -9102,7 +9273,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 23959994,
+      "offset": 23952004,
       "before": "0000a041",
       "after": "00002041",
       "entry": "data-common/bottom_adjust.entities",
@@ -9110,7 +9281,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 24095356,
+      "offset": 24087366,
       "before": "00000041",
       "after": "00008040",
       "entry": "data-common/bottom_adjust.entities",
@@ -9118,7 +9289,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 24141375,
+      "offset": 24133385,
       "before": "0000a041",
       "after": "00002041",
       "entry": "data-common/bottom_adjust.entities",
@@ -9126,7 +9297,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 24250790,
+      "offset": 24242800,
       "before": "0000003f",
       "after": "0000803e",
       "entry": "data-common/bottom_bridge_tall.entities",
@@ -9134,7 +9305,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 24255928,
+      "offset": 24247938,
       "before": "00000041",
       "after": "00008040",
       "entry": "data-common/bottom_bridge_tall.entities",
@@ -9142,7 +9313,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 24595302,
+      "offset": 24587312,
       "before": "00000041",
       "after": "00008040",
       "entry": "data-common/bottom_bridge_tall.entities",
@@ -9150,7 +9321,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 24596623,
+      "offset": 24588633,
       "before": "00000041",
       "after": "00008040",
       "entry": "data-common/bottom_bridge_tall.entities",
@@ -9158,7 +9329,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 24597944,
+      "offset": 24589954,
       "before": "00000041",
       "after": "00008040",
       "entry": "data-common/bottom_bridge_tall.entities",
@@ -9166,7 +9337,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 24625991,
+      "offset": 24618001,
       "before": "00000041",
       "after": "00008040",
       "entry": "data-common/bottom_bridge_tall.entities",
@@ -9174,7 +9345,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 24658135,
+      "offset": 24650145,
       "before": "0000003f",
       "after": "0000803e",
       "entry": "data-common/bottom_bridge_tall.entities",
@@ -9182,7 +9353,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 24659575,
+      "offset": 24651585,
       "before": "0000003f",
       "after": "0000803e",
       "entry": "data-common/bottom_bridge_tall.entities",
@@ -9190,7 +9361,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 24713695,
+      "offset": 24705705,
       "before": "00004040",
       "after": "0000c03f",
       "entry": "data-common/bottom_bridge_tall.entities",
@@ -9198,7 +9369,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 24720165,
+      "offset": 24712175,
       "before": "0000003f",
       "after": "0000803e",
       "entry": "data-common/bottom_bridge_tall.entities",
@@ -9206,7 +9377,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 24725402,
+      "offset": 24717412,
       "before": "0000003f",
       "after": "0000803e",
       "entry": "data-common/bottom_bridge_tall.entities",
@@ -9214,7 +9385,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 24756521,
+      "offset": 24748543,
       "before": "00000041",
       "after": "00008040",
       "entry": "data-common/bottom_bridge_v2.entities",
@@ -9222,7 +9393,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 25041649,
+      "offset": 25033671,
       "before": "00000041",
       "after": "00008040",
       "entry": "data-common/bottom_bridge_v2.entities",
@@ -9230,7 +9401,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 25042982,
+      "offset": 25035004,
       "before": "0000003f",
       "after": "0000803e",
       "entry": "data-common/bottom_bridge_v2.entities",
@@ -9238,7 +9409,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 25044422,
+      "offset": 25036444,
       "before": "0000003f",
       "after": "0000803e",
       "entry": "data-common/bottom_bridge_v2.entities",
@@ -9246,7 +9417,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 25045862,
+      "offset": 25037884,
       "before": "0000003f",
       "after": "0000803e",
       "entry": "data-common/bottom_bridge_v2.entities",
@@ -9254,7 +9425,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 26416847,
+      "offset": 26408917,
       "before": "00008040",
       "after": "00000040",
       "entry": "data-common/breath_skip.entities",
@@ -9262,7 +9433,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 26436145,
+      "offset": 26428215,
       "before": "00000042",
       "after": "00008041",
       "entry": "data-common/breath_skip.entities",
@@ -9270,7 +9441,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 26612811,
+      "offset": 26604893,
       "before": "00000043",
       "after": "00008042",
       "entry": "data-common/bridgey.entities",
@@ -9278,7 +9449,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 26631016,
+      "offset": 26623098,
       "before": "00002041",
       "after": "0000a040",
       "entry": "data-common/bridgey.entities",
@@ -9286,7 +9457,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 26685846,
+      "offset": 26677928,
       "before": "00002041",
       "after": "0000a040",
       "entry": "data-common/bridgey.entities",
@@ -9294,7 +9465,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 26687185,
+      "offset": 26679267,
       "before": "00002041",
       "after": "0000a040",
       "entry": "data-common/bridgey.entities",
@@ -9302,7 +9473,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 26688524,
+      "offset": 26680606,
       "before": "00002041",
       "after": "0000a040",
       "entry": "data-common/bridgey.entities",
@@ -9310,7 +9481,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 26743779,
+      "offset": 26735873,
       "before": "00002041",
       "after": "0000a040",
       "entry": "data-common/bridgey2.entities",
@@ -9318,7 +9489,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 26752030,
+      "offset": 26744124,
       "before": "00002041",
       "after": "0000a040",
       "entry": "data-common/bridgey2.entities",
@@ -9326,7 +9497,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 26886952,
+      "offset": 26879046,
       "before": "00000043",
       "after": "00008042",
       "entry": "data-common/bridgey2.entities",
@@ -9334,7 +9505,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 26954037,
+      "offset": 26946143,
       "before": "00002041",
       "after": "0000a040",
       "entry": "data-common/bridgey2b.entities",
@@ -9342,7 +9513,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 26959875,
+      "offset": 26951981,
       "before": "00002041",
       "after": "0000a040",
       "entry": "data-common/bridgey2b.entities",
@@ -9350,7 +9521,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 27046460,
+      "offset": 27038566,
       "before": "00000043",
       "after": "00008042",
       "entry": "data-common/bridgey2b.entities",
@@ -9358,7 +9529,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 27092097,
+      "offset": 27084203,
       "before": "00002041",
       "after": "0000a040",
       "entry": "data-common/bridgey3_abstract_art.entities",
@@ -9366,7 +9537,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 27093414,
+      "offset": 27085520,
       "before": "00000043",
       "after": "00008042",
       "entry": "data-common/bridgey3_abstract_art.entities",
@@ -9374,7 +9545,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 27141052,
+      "offset": 27133158,
       "before": "0000a040",
       "after": "00002040",
       "entry": "data-common/bridgey3_abstract_art.entities",
@@ -9382,7 +9553,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 27145744,
+      "offset": 27137850,
       "before": "00002041",
       "after": "0000a040",
       "entry": "data-common/bridgey3_abstract_art.entities",
@@ -9390,7 +9561,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 31286473,
+      "offset": 31278699,
       "before": "00000041",
       "after": "00008040",
       "entry": "data-common/carry_simplified.entities",
@@ -9398,7 +9569,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 31287739,
+      "offset": 31279965,
       "before": "00000041",
       "after": "00008040",
       "entry": "data-common/carry_simplified.entities",
@@ -9406,7 +9577,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 31318747,
+      "offset": 31310973,
       "before": "0000c041",
       "after": "00004041",
       "entry": "data-common/carry_simplified.entities",
@@ -9414,7 +9585,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 31320053,
+      "offset": 31312279,
       "before": "0000c041",
       "after": "00004041",
       "entry": "data-common/carry_simplified.entities",
@@ -9422,7 +9593,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 31321359,
+      "offset": 31313585,
       "before": "0000c041",
       "after": "00004041",
       "entry": "data-common/carry_simplified.entities",
@@ -9430,7 +9601,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 32012320,
+      "offset": 32004594,
       "before": "0000c041",
       "after": "00004041",
       "entry": "data-common/catching_up_v0.entities",
@@ -9438,7 +9609,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 32037853,
+      "offset": 32030127,
       "before": "0000c041",
       "after": "00004041",
       "entry": "data-common/catching_up_v2.entities",
@@ -9446,7 +9617,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 32570096,
+      "offset": 32562382,
       "before": "00000041",
       "after": "00008040",
       "entry": "data-common/chain_gang3.entities",
@@ -9454,7 +9625,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 33330444,
+      "offset": 33322742,
       "before": "0000c041",
       "after": "00004041",
       "entry": "data-common/chasm_3.entities",
@@ -9462,7 +9633,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 33384516,
+      "offset": 33376814,
       "before": "0000c041",
       "after": "00004041",
       "entry": "data-common/chasm_3.entities",
@@ -9470,7 +9641,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 33450784,
+      "offset": 33443094,
       "before": "00000042",
       "after": "00008041",
       "entry": "data-common/cleric_fly_intro3_v2.entities",
@@ -9478,7 +9649,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 33452246,
+      "offset": 33444556,
       "before": "00000042",
       "after": "00008041",
       "entry": "data-common/cleric_fly_intro3_v2.entities",
@@ -9486,7 +9657,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 33453685,
+      "offset": 33445995,
       "before": "00004042",
       "after": "0000c041",
       "entry": "data-common/cleric_fly_intro3_v2.entities",
@@ -9494,7 +9665,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 33743537,
+      "offset": 33735826,
       "before": "00004040",
       "after": "0000c03f",
       "entry": "data-common/cleric_isles.entities",
@@ -9502,7 +9673,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 33744931,
+      "offset": 33737220,
       "before": "00004040",
       "after": "0000c03f",
       "entry": "data-common/cleric_isles.entities",
@@ -9510,7 +9681,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 33746325,
+      "offset": 33738614,
       "before": "00004040",
       "after": "0000c03f",
       "entry": "data-common/cleric_isles.entities",
@@ -9518,7 +9689,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 33942353,
+      "offset": 33934642,
       "before": "00000041",
       "after": "00008040",
       "entry": "data-common/cleric_isles.entities",
@@ -9526,7 +9697,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 33943619,
+      "offset": 33935908,
       "before": "00000041",
       "after": "00008040",
       "entry": "data-common/cleric_isles.entities",
@@ -9534,7 +9705,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 33962249,
+      "offset": 33954538,
       "before": "00000041",
       "after": "00008040",
       "entry": "data-common/cleric_isles.entities",
@@ -9542,7 +9713,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 34679189,
+      "offset": 34671153,
       "before": "1a000040",
       "after": "1a00803f",
       "entry": "data-common/clone_goblin.entities",
@@ -9550,7 +9721,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 35109674,
+      "offset": 35101638,
       "before": "00008041",
       "after": "00000041",
       "entry": "data-common/clone_goblin.entities",
@@ -9558,7 +9729,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 35110923,
+      "offset": 35102887,
       "before": "00000041",
       "after": "00008040",
       "entry": "data-common/clone_goblin.entities",
@@ -9566,7 +9737,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 36544577,
+      "offset": 36536601,
       "before": "0000a841",
       "after": "00000000",
       "entry": "data-common/come_closer.entities",
@@ -9574,7 +9745,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 36572296,
+      "offset": 36564320,
       "before": "0000a841",
       "after": "00000000",
       "entry": "data-common/come_closer.entities",
@@ -9582,7 +9753,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 36583382,
+      "offset": 36575406,
       "before": "00008042",
       "after": "00000042",
       "entry": "data-common/come_closer.entities",
@@ -9590,7 +9761,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 36714103,
+      "offset": 36706127,
       "before": "0000a841",
       "after": "00000000",
       "entry": "data-common/come_closer.entities",
@@ -9598,7 +9769,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 36716573,
+      "offset": 36708597,
       "before": "0000a841",
       "after": "00000000",
       "entry": "data-common/come_closer.entities",
@@ -9606,7 +9777,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 36719043,
+      "offset": 36711067,
       "before": "0000a841",
       "after": "00000000",
       "entry": "data-common/come_closer.entities",
@@ -9614,7 +9785,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 36722402,
+      "offset": 36714426,
       "before": "0000a841",
       "after": "00000000",
       "entry": "data-common/come_closer.entities",
@@ -9622,7 +9793,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 38593263,
+      "offset": 38585335,
       "before": "00008041",
       "after": "00000041",
       "entry": "data-common/crystal_bridges.entities",
@@ -9630,7 +9801,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 38595871,
+      "offset": 38587943,
       "before": "00000042",
       "after": "00008041",
       "entry": "data-common/crystal_bridges.entities",
@@ -9638,7 +9809,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 38784332,
+      "offset": 38776416,
       "before": "0000a041",
       "after": "00002041",
       "entry": "data-common/crystal_island.entities",
@@ -9646,7 +9817,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 38841592,
+      "offset": 38833676,
       "before": "0000003f",
       "after": "0000803e",
       "entry": "data-common/crystal_island.entities",
@@ -9654,7 +9825,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 38842976,
+      "offset": 38835060,
       "before": "00008040",
       "after": "00000040",
       "entry": "data-common/crystal_island.entities",
@@ -9662,7 +9833,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 38844298,
+      "offset": 38836382,
       "before": "0000003f",
       "after": "0000803e",
       "entry": "data-common/crystal_island.entities",
@@ -9670,7 +9841,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 38845727,
+      "offset": 38837811,
       "before": "0000003f",
       "after": "0000803e",
       "entry": "data-common/crystal_island.entities",
@@ -9678,7 +9849,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 41233382,
+      "offset": 41225502,
       "before": "0000c041",
       "after": "00004041",
       "entry": "data-common/crystals_not_stones.entities",
@@ -9686,7 +9857,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 41234417,
+      "offset": 41226537,
       "before": "00000042",
       "after": "00008041",
       "entry": "data-common/crystals_not_stones.entities",
@@ -9694,7 +9865,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 41284561,
+      "offset": 41276681,
       "before": "00008041",
       "after": "00000041",
       "entry": "data-common/crystals_not_stones.entities",
@@ -9702,7 +9873,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 44480582,
+      "offset": 44472774,
       "before": "0000e040",
       "after": "00006040",
       "entry": "data-common/depositor_bard.entities",
@@ -9710,7 +9881,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 44481938,
+      "offset": 44474130,
       "before": "0000e040",
       "after": "00006040",
       "entry": "data-common/depositor_bard.entities",
@@ -9718,7 +9889,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 47176338,
+      "offset": 47168590,
       "before": "00000041",
       "after": "00008040",
       "entry": "data-common/diag_slide.entities",
@@ -9726,7 +9897,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 47329962,
+      "offset": 47322226,
       "before": "00002042",
       "after": "0000a041",
       "entry": "data-common/dipping_your_toes_in.entities",
@@ -9734,7 +9905,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 47331163,
+      "offset": 47323427,
       "before": "00008040",
       "after": "00000040",
       "entry": "data-common/dipping_your_toes_in.entities",
@@ -9742,7 +9913,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 47369563,
+      "offset": 47361827,
       "before": "00008040",
       "after": "00000040",
       "entry": "data-common/dipping_your_toes_in.entities",
@@ -9750,7 +9921,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 47396192,
+      "offset": 47388456,
       "before": "00008040",
       "after": "00000040",
       "entry": "data-common/dipping_your_toes_in.entities",
@@ -9758,7 +9929,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 47396976,
+      "offset": 47389240,
       "before": "00008040",
       "after": "00000040",
       "entry": "data-common/dipping_your_toes_in.entities",
@@ -9766,7 +9937,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 47397760,
+      "offset": 47390024,
       "before": "00008040",
       "after": "00000040",
       "entry": "data-common/dipping_your_toes_in.entities",
@@ -9774,7 +9945,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 47398544,
+      "offset": 47390808,
       "before": "00008040",
       "after": "00000040",
       "entry": "data-common/dipping_your_toes_in.entities",
@@ -9782,7 +9953,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 48088335,
+      "offset": 48080623,
       "before": "00000043",
       "after": "00008042",
       "entry": "data-common/dont_push_the_button.entities",
@@ -9790,7 +9961,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 51344147,
+      "offset": 51336531,
       "before": "00008041",
       "after": "00000041",
       "entry": "data-common/double_up.entities",
@@ -9798,7 +9969,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 52020886,
+      "offset": 52013294,
       "before": "00000042",
       "after": "00008041",
       "entry": "data-common/dragon_compass.entities",
@@ -9806,7 +9977,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 52023096,
+      "offset": 52015504,
       "before": "00006040",
       "after": "0000e03f",
       "entry": "data-common/dragon_compass.entities",
@@ -9814,7 +9985,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 52024456,
+      "offset": 52016864,
       "before": "00006040",
       "after": "0000e03f",
       "entry": "data-common/dragon_compass.entities",
@@ -9822,7 +9993,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 52025838,
+      "offset": 52018246,
       "before": "00006040",
       "after": "0000e03f",
       "entry": "data-common/dragon_compass.entities",
@@ -9830,7 +10001,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 52027198,
+      "offset": 52019606,
       "before": "00006040",
       "after": "0000e03f",
       "entry": "data-common/dragon_compass.entities",
@@ -9838,7 +10009,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 52028580,
+      "offset": 52020988,
       "before": "00006040",
       "after": "0000e03f",
       "entry": "data-common/dragon_compass.entities",
@@ -9846,7 +10017,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 52029972,
+      "offset": 52022380,
       "before": "00006040",
       "after": "0000e03f",
       "entry": "data-common/dragon_compass.entities",
@@ -9854,7 +10025,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 53000362,
+      "offset": 52992843,
       "before": "00008041",
       "after": "00000041",
       "entry": "data-common/dragons_layer.entities",
@@ -9862,7 +10033,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 53566992,
+      "offset": 53559486,
       "before": "00004040",
       "after": "0000c03f",
       "entry": "data-common/drop_off.entities",
@@ -9870,7 +10041,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 53568276,
+      "offset": 53560770,
       "before": "00004040",
       "after": "0000c03f",
       "entry": "data-common/drop_off.entities",
@@ -9878,7 +10049,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 53569571,
+      "offset": 53562065,
       "before": "00004040",
       "after": "0000c03f",
       "entry": "data-common/drop_off.entities",
@@ -9886,7 +10057,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 53571183,
+      "offset": 53563677,
       "before": "00004040",
       "after": "0000c03f",
       "entry": "data-common/drop_off.entities",
@@ -9894,7 +10065,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 53972111,
+      "offset": 53964617,
       "before": "0000c042",
       "after": "00004042",
       "entry": "data-common/drop_operation_v3.entities",
@@ -9902,7 +10073,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 55744871,
+      "offset": 55737413,
       "before": "00000042",
       "after": "00008041",
       "entry": "data-common/drowner.entities",
@@ -9910,7 +10081,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 55780163,
+      "offset": 55772705,
       "before": "00008041",
       "after": "00000041",
       "entry": "data-common/drowner.entities",
@@ -9918,7 +10089,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 55781675,
+      "offset": 55774217,
       "before": "00000040",
       "after": "0000803f",
       "entry": "data-common/drowner.entities",
@@ -9926,7 +10097,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 57675583,
+      "offset": 57668259,
       "before": "00000041",
       "after": "00008040",
       "entry": "data-common/dunk_tank_alt.entities",
@@ -9934,7 +10105,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 57676982,
+      "offset": 57669658,
       "before": "00000041",
       "after": "00008040",
       "entry": "data-common/dunk_tank_alt.entities",
@@ -9942,7 +10113,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 57678379,
+      "offset": 57671055,
       "before": "00008040",
       "after": "00000040",
       "entry": "data-common/dunk_tank_alt.entities",
@@ -9950,7 +10121,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 57679754,
+      "offset": 57672430,
       "before": "00000040",
       "after": "0000803f",
       "entry": "data-common/dunk_tank_alt.entities",
@@ -9958,7 +10129,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 57796934,
+      "offset": 57789610,
       "before": "00008040",
       "after": "00000040",
       "entry": "data-common/dunk_tank_alt.entities",
@@ -9966,7 +10137,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 68258239,
+      "offset": 68237538,
       "before": "00000043",
       "after": "00008042",
       "entry": "data-common/end2_river_place.entities",
@@ -9974,7 +10145,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 68259593,
+      "offset": 68238892,
       "before": "00000043",
       "after": "00008042",
       "entry": "data-common/end2_river_place.entities",
@@ -9982,7 +10153,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 68762972,
+      "offset": 68764235,
       "before": "0000e040",
       "after": "00006040",
       "entry": "data-common/end3_denoise_pool.entities",
@@ -9990,7 +10161,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 68861658,
+      "offset": 68859418,
       "before": "0000e040",
       "after": "00006040",
       "entry": "data-common/end3_denoise_pool.entities",
@@ -9998,7 +10169,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 70797916,
+      "offset": 70802935,
       "before": "00008041",
       "after": "00000041",
       "entry": "data-common/end3_off_topic_alt.entities",
@@ -10006,7 +10177,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 70798979,
+      "offset": 70803998,
       "before": "00008041",
       "after": "00000041",
       "entry": "data-common/end3_off_topic_alt.entities",
@@ -10014,7 +10185,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 70800042,
+      "offset": 70805061,
       "before": "00008041",
       "after": "00000041",
       "entry": "data-common/end3_off_topic_alt.entities",
@@ -10022,7 +10193,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 71027172,
+      "offset": 71032191,
       "before": "0000a841",
       "after": "00000000",
       "entry": "data-common/end3_off_topic_alt.entities",
@@ -10030,7 +10201,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 71028498,
+      "offset": 71033517,
       "before": "0000a841",
       "after": "00000000",
       "entry": "data-common/end3_off_topic_alt.entities",
@@ -10038,7 +10209,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 71029824,
+      "offset": 71034843,
       "before": "0000a841",
       "after": "00000000",
       "entry": "data-common/end3_off_topic_alt.entities",
@@ -10046,7 +10217,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 71031150,
+      "offset": 71036169,
       "before": "0000a841",
       "after": "00000000",
       "entry": "data-common/end3_off_topic_alt.entities",
@@ -10054,7 +10225,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 71032476,
+      "offset": 71037495,
       "before": "0000a841",
       "after": "00000000",
       "entry": "data-common/end3_off_topic_alt.entities",
@@ -10062,7 +10233,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 71140892,
+      "offset": 71145911,
       "before": "0000a841",
       "after": "00000000",
       "entry": "data-common/end3_off_topic_alt.entities",
@@ -10070,7 +10241,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 71143424,
+      "offset": 71148443,
       "before": "0000a841",
       "after": "00000000",
       "entry": "data-common/end3_off_topic_alt.entities",
@@ -10078,7 +10249,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 71145442,
+      "offset": 71150461,
       "before": "0000a841",
       "after": "00000000",
       "entry": "data-common/end3_off_topic_alt.entities",
@@ -10086,7 +10257,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 71147460,
+      "offset": 71152479,
       "before": "0000a841",
       "after": "00000000",
       "entry": "data-common/end3_off_topic_alt.entities",
@@ -10094,7 +10265,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 71149743,
+      "offset": 71154762,
       "before": "0000a841",
       "after": "00000000",
       "entry": "data-common/end3_off_topic_alt.entities",
@@ -10102,7 +10273,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 72003527,
+      "offset": 72008833,
       "before": "0000c842",
       "after": "00004842",
       "entry": "data-common/end3_off_topic_heroes.entities",
@@ -10110,7 +10281,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 72005101,
+      "offset": 72010407,
       "before": "0000c842",
       "after": "00004842",
       "entry": "data-common/end3_off_topic_heroes.entities",
@@ -10118,7 +10289,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 72006407,
+      "offset": 72011713,
       "before": "0000c842",
       "after": "00004842",
       "entry": "data-common/end3_off_topic_heroes.entities",
@@ -10126,7 +10297,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 72007713,
+      "offset": 72013019,
       "before": "0000c842",
       "after": "00004842",
       "entry": "data-common/end3_off_topic_heroes.entities",
@@ -10134,7 +10305,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 72544163,
+      "offset": 72549490,
       "before": "34e8a343",
       "after": "34e82343",
       "entry": "data-common/end3_off_topic_mirror.entities",
@@ -10142,7 +10313,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 73030065,
+      "offset": 73035392,
       "before": "0000c041",
       "after": "00004041",
       "entry": "data-common/end3_off_topic_mirror.entities",
@@ -10150,7 +10321,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 78930157,
+      "offset": 78949602,
       "before": "00000042",
       "after": "00008041",
       "entry": "data-common/end3_reorder_mirror.entities",
@@ -10158,7 +10329,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 81472305,
+      "offset": 81493292,
       "before": "0000c042",
       "after": "00004042",
       "entry": "data-common/endpoint_holder3.entities",
@@ -10166,7 +10337,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 81473652,
+      "offset": 81494639,
       "before": "0000c042",
       "after": "00004042",
       "entry": "data-common/endpoint_holder3.entities",
@@ -10174,7 +10345,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 81797334,
+      "offset": 81818321,
       "before": "0000c042",
       "after": "00004042",
       "entry": "data-common/endpoint_holder4.entities",
@@ -10182,7 +10353,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 81798681,
+      "offset": 81819668,
       "before": "0000c042",
       "after": "00004042",
       "entry": "data-common/endpoint_holder4.entities",
@@ -10190,7 +10361,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 82032443,
+      "offset": 82053430,
       "before": "00000042",
       "after": "00000000",
       "entry": "data-common/endpoint_holder4.entities",
@@ -10198,7 +10369,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 86220294,
+      "offset": 86284091,
       "before": "00002041",
       "after": "0000a040",
       "entry": "data-common/escape_bridge.entities",
@@ -10206,7 +10377,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 86250420,
+      "offset": 86314217,
       "before": "0000a041",
       "after": "00002041",
       "entry": "data-common/escape_bridge.entities",
@@ -10214,7 +10385,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 86251758,
+      "offset": 86315555,
       "before": "0000a041",
       "after": "00002041",
       "entry": "data-common/escape_bridge.entities",
@@ -10222,7 +10393,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 86253118,
+      "offset": 86316915,
       "before": "0000a041",
       "after": "00002041",
       "entry": "data-common/escape_bridge.entities",
@@ -10230,7 +10401,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 86254478,
+      "offset": 86318275,
       "before": "0000a041",
       "after": "00002041",
       "entry": "data-common/escape_bridge.entities",
@@ -10238,7 +10409,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 86255838,
+      "offset": 86319635,
       "before": "0000a041",
       "after": "00002041",
       "entry": "data-common/escape_bridge.entities",
@@ -10246,7 +10417,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 86257528,
+      "offset": 86321325,
       "before": "0000a041",
       "after": "00002041",
       "entry": "data-common/escape_bridge.entities",
@@ -10254,7 +10425,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 88390662,
+      "offset": 88454459,
       "before": "0000c842",
       "after": "00004842",
       "entry": "data-common/falling_blocker_v3.entities",
@@ -10262,7 +10433,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 88392001,
+      "offset": 88455798,
       "before": "0000c842",
       "after": "00004842",
       "entry": "data-common/falling_blocker_v3.entities",
@@ -10270,7 +10441,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 88612929,
+      "offset": 88676738,
       "before": "00008040",
       "after": "00000040",
       "entry": "data-common/falling_button.entities",
@@ -10278,7 +10449,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 88615396,
+      "offset": 88679205,
       "before": "00008040",
       "after": "00000040",
       "entry": "data-common/falling_button.entities",
@@ -10286,7 +10457,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 90854056,
+      "offset": 90917889,
       "before": "0000c842",
       "after": "00004842",
       "entry": "data-common/far_cl_no_walls_pit.entities",
@@ -10294,7 +10465,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 90919722,
+      "offset": 90983555,
       "before": "0000c842",
       "after": "00004842",
       "entry": "data-common/far_cl_no_walls_pit.entities",
@@ -10302,7 +10473,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 92569851,
+      "offset": 92634185,
       "before": "00008041",
       "after": "00000041",
       "entry": "data-common/fire_from_above_2.entities",
@@ -10310,7 +10481,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 95995821,
+      "offset": 96060805,
       "before": "00007041",
       "after": "0000f040",
       "entry": "data-common/flamethrower.entities",
@@ -10318,7 +10489,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 96369183,
+      "offset": 96434191,
       "before": "00000043",
       "after": "00008042",
       "entry": "data-common/floating_gardens.entities",
@@ -10326,7 +10497,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 96370575,
+      "offset": 96435583,
       "before": "00000041",
       "after": "00008040",
       "entry": "data-common/floating_gardens.entities",
@@ -10334,7 +10505,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 96373148,
+      "offset": 96438156,
       "before": "00000040",
       "after": "0000803f",
       "entry": "data-common/floating_gardens.entities",
@@ -10342,7 +10513,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 96505637,
+      "offset": 96570645,
       "before": "00000041",
       "after": "00008040",
       "entry": "data-common/floating_gardens.entities",
@@ -10350,7 +10521,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 96506932,
+      "offset": 96571940,
       "before": "00000041",
       "after": "00008040",
       "entry": "data-common/floating_gardens.entities",
@@ -10358,7 +10529,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 96508197,
+      "offset": 96573205,
       "before": "00000040",
       "after": "0000803f",
       "entry": "data-common/floating_gardens.entities",
@@ -10366,7 +10537,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 100266053,
+      "offset": 100332183,
       "before": "00004040",
       "after": "0000c03f",
       "entry": "data-common/front_side_bus2.entities",
@@ -10374,7 +10545,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 100267315,
+      "offset": 100333445,
       "before": "00004040",
       "after": "0000c03f",
       "entry": "data-common/front_side_bus2.entities",
@@ -10382,7 +10553,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 100268599,
+      "offset": 100334729,
       "before": "00004040",
       "after": "0000c03f",
       "entry": "data-common/front_side_bus2.entities",
@@ -10390,7 +10561,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 100269861,
+      "offset": 100335991,
       "before": "00004040",
       "after": "0000c03f",
       "entry": "data-common/front_side_bus2.entities",
@@ -10398,7 +10569,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 100271134,
+      "offset": 100337264,
       "before": "00000040",
       "after": "0000803f",
       "entry": "data-common/front_side_bus2.entities",
@@ -10406,7 +10577,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 106135740,
+      "offset": 106202027,
       "before": "00000041",
       "after": "00008040",
       "entry": "data-common/gem_transport.entities",
@@ -10414,7 +10585,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 106137147,
+      "offset": 106203434,
       "before": "00004040",
       "after": "0000c03f",
       "entry": "data-common/gem_transport.entities",
@@ -10422,7 +10593,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 106216953,
+      "offset": 106283240,
       "before": "00004040",
       "after": "0000c03f",
       "entry": "data-common/gem_transport_2.entities",
@@ -10430,7 +10601,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 106218206,
+      "offset": 106284493,
       "before": "00000041",
       "after": "00008040",
       "entry": "data-common/gem_transport_2.entities",
@@ -10438,7 +10609,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 107844234,
+      "offset": 107910557,
       "before": "00000041",
       "after": "00008040",
       "entry": "data-common/goblin_below_intro_same_z.entities",
@@ -10446,7 +10617,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 108117491,
+      "offset": 108183826,
       "before": "00004042",
       "after": "0000c041",
       "entry": "data-common/goblin_express.entities",
@@ -10454,7 +10625,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 108118768,
+      "offset": 108185103,
       "before": "00000041",
       "after": "00008040",
       "entry": "data-common/goblin_express.entities",
@@ -10462,7 +10633,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 108120219,
+      "offset": 108186554,
       "before": "00000041",
       "after": "00008040",
       "entry": "data-common/goblin_express.entities",
@@ -10470,7 +10641,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 108613474,
+      "offset": 108679821,
       "before": "0000c842",
       "after": "00004842",
       "entry": "data-common/goblin_hat_v2.entities",
@@ -10478,7 +10649,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 108614780,
+      "offset": 108681127,
       "before": "0000c842",
       "after": "00004842",
       "entry": "data-common/goblin_hat_v2.entities",
@@ -10486,7 +10657,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 112182372,
+      "offset": 112248767,
       "before": "00008041",
       "after": "00000041",
       "entry": "data-common/green_revolution.entities",
@@ -10494,7 +10665,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 112906797,
+      "offset": 112973204,
       "before": "00004040",
       "after": "0000c03f",
       "entry": "data-common/greenhouse.entities",
@@ -10502,7 +10673,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 112908052,
+      "offset": 112974459,
       "before": "0000c040",
       "after": "00004040",
       "entry": "data-common/greenhouse.entities",
@@ -10510,7 +10681,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 112909271,
+      "offset": 112975678,
       "before": "00007041",
       "after": "0000f040",
       "entry": "data-common/greenhouse.entities",
@@ -10518,7 +10689,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 112965307,
+      "offset": 113031726,
       "before": "00000043",
       "after": "00008042",
       "entry": "data-common/gully_alt.entities",
@@ -10526,7 +10697,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 118697782,
+      "offset": 118764345,
       "before": "cdcc4c3e",
       "after": "cdcccc3d",
       "entry": "data-common/heroes1_17.entities",
@@ -10534,7 +10705,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 118699211,
+      "offset": 118765774,
       "before": "0000003f",
       "after": "0000803e",
       "entry": "data-common/heroes1_17.entities",
@@ -10542,7 +10713,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 118700983,
+      "offset": 118767546,
       "before": "0000003f",
       "after": "0000803e",
       "entry": "data-common/heroes1_17.entities",
@@ -10550,7 +10721,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 118711650,
+      "offset": 118778213,
       "before": "cdcc4c3e",
       "after": "cdcccc3d",
       "entry": "data-common/heroes1_17.entities",
@@ -10558,7 +10729,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 118713101,
+      "offset": 118779664,
       "before": "cdcc4c3e",
       "after": "cdcccc3d",
       "entry": "data-common/heroes1_17.entities",
@@ -10566,7 +10737,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 119783652,
+      "offset": 119850239,
       "before": "0000a041",
       "after": "00002041",
       "entry": "data-common/heroes1_19_jail.entities",
@@ -10574,7 +10745,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 120026241,
+      "offset": 120092828,
       "before": "0000a041",
       "after": "00002041",
       "entry": "data-common/heroes1_21_v3.entities",
@@ -10582,7 +10753,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 131363750,
+      "offset": 131431070,
       "before": "00008043",
       "after": "00000043",
       "entry": "data-common/heroes3_4.entities",
@@ -10590,7 +10761,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 131611416,
+      "offset": 131678748,
       "before": "00008043",
       "after": "00000043",
       "entry": "data-common/heroes3_5.entities",
@@ -10598,7 +10769,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 133514035,
+      "offset": 133581415,
       "before": "00000043",
       "after": "00008042",
       "entry": "data-common/heroes3_8_v4_alt.entities",
@@ -10606,7 +10777,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 136274138,
+      "offset": 136341578,
       "before": "0000c042",
       "after": "00004042",
       "entry": "data-common/hover_corner_3.entities",
@@ -10614,7 +10785,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 136531613,
+      "offset": 136599053,
       "before": "00000042",
       "after": "00000000",
       "entry": "data-common/hover_corner_4.entities",
@@ -10622,7 +10793,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 136533820,
+      "offset": 136601260,
       "before": "0000c042",
       "after": "00004042",
       "entry": "data-common/hover_corner_4.entities",
@@ -10630,7 +10801,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 136535167,
+      "offset": 136602607,
       "before": "0000c042",
       "after": "00004042",
       "entry": "data-common/hover_corner_4.entities",
@@ -10638,7 +10809,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 139658702,
+      "offset": 139726178,
       "before": "0000c041",
       "after": "00004041",
       "entry": "data-common/implausible_bridge_2.entities",
@@ -10646,7 +10817,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 141172947,
+      "offset": 141240459,
       "before": "00008040",
       "after": "00000040",
       "entry": "data-common/indirect_skip_2.entities",
@@ -10654,7 +10825,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 141178116,
+      "offset": 141245628,
       "before": "00008040",
       "after": "00000040",
       "entry": "data-common/indirect_skip_2.entities",
@@ -10662,7 +10833,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 141178900,
+      "offset": 141246412,
       "before": "00008040",
       "after": "00000040",
       "entry": "data-common/indirect_skip_2.entities",
@@ -10670,7 +10841,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 141317483,
+      "offset": 141384995,
       "before": "00008040",
       "after": "00000040",
       "entry": "data-common/indirect_skip_3.entities",
@@ -10678,7 +10849,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 141515715,
+      "offset": 141583227,
       "before": "00008040",
       "after": "00000040",
       "entry": "data-common/indirect_skip_3.entities",
@@ -10686,7 +10857,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 142210597,
+      "offset": 142415990,
       "before": "01",
       "after": "00",
       "entry": "data-common/ingame_particles.entities",
@@ -10694,7 +10865,7 @@
       "field": "enable_burst"
     },
     {
-      "offset": 142211698,
+      "offset": 142417091,
       "before": "01",
       "after": "00",
       "entry": "data-common/ingame_particles.entities",
@@ -10702,7 +10873,7 @@
       "field": "enable_burst"
     },
     {
-      "offset": 142212046,
+      "offset": 142417439,
       "before": "0000c041",
       "after": "00000000",
       "entry": "data-common/ingame_particles.entities",
@@ -10710,7 +10881,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 142214908,
+      "offset": 142420301,
       "before": "01",
       "after": "00",
       "entry": "data-common/ingame_particles.entities",
@@ -10718,7 +10889,7 @@
       "field": "enable_burst"
     },
     {
-      "offset": 142216028,
+      "offset": 142421421,
       "before": "01",
       "after": "00",
       "entry": "data-common/ingame_particles.entities",
@@ -10726,7 +10897,7 @@
       "field": "enable_burst"
     },
     {
-      "offset": 142217239,
+      "offset": 142422632,
       "before": "01",
       "after": "00",
       "entry": "data-common/ingame_particles.entities",
@@ -10734,7 +10905,7 @@
       "field": "enable_burst"
     },
     {
-      "offset": 142217609,
+      "offset": 142423002,
       "before": "0000c041",
       "after": "00000000",
       "entry": "data-common/ingame_particles.entities",
@@ -10742,7 +10913,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 142219698,
+      "offset": 142425091,
       "before": "01",
       "after": "00",
       "entry": "data-common/ingame_particles.entities",
@@ -10750,7 +10921,7 @@
       "field": "enable_burst"
     },
     {
-      "offset": 142224693,
+      "offset": 142430086,
       "before": "01",
       "after": "00",
       "entry": "data-common/ingame_particles.entities",
@@ -10758,7 +10929,7 @@
       "field": "enable_burst"
     },
     {
-      "offset": 142225813,
+      "offset": 142431206,
       "before": "01",
       "after": "00",
       "entry": "data-common/ingame_particles.entities",
@@ -10766,7 +10937,7 @@
       "field": "enable_burst"
     },
     {
-      "offset": 142229705,
+      "offset": 142435098,
       "before": "0bcb7843",
       "after": "00000000",
       "entry": "data-common/ingame_particles.entities",
@@ -10774,7 +10945,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 142244377,
+      "offset": 142449770,
       "before": "e19ac143",
       "after": "00000000",
       "entry": "data-common/ingame_particles.entities",
@@ -10782,7 +10953,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 142246493,
+      "offset": 142451886,
       "before": "00000040",
       "after": "00000000",
       "entry": "data-common/ingame_particles.entities",
@@ -10790,7 +10961,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 142284831,
+      "offset": 142490224,
       "before": "00004843",
       "after": "0000c842",
       "entry": "data-common/ingame_particles.entities",
@@ -10798,7 +10969,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 142308021,
+      "offset": 142513414,
       "before": "00000041",
       "after": "00000000",
       "entry": "data-common/ingame_particles.entities",
@@ -10806,7 +10977,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 142313901,
+      "offset": 142519294,
       "before": "fcffef41",
       "after": "00000000",
       "entry": "data-common/ingame_particles.entities",
@@ -10814,7 +10985,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 142364301,
+      "offset": 142569694,
       "before": "519ac143",
       "after": "00000000",
       "entry": "data-common/ingame_particles.entities",
@@ -10822,7 +10993,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 142416597,
+      "offset": 142621990,
       "before": "0000fa43",
       "after": "00000000",
       "entry": "data-common/ingame_particles.entities",
@@ -10830,7 +11001,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 142438817,
+      "offset": 142644210,
       "before": "0000a040",
       "after": "00000000",
       "entry": "data-common/ingame_particles.entities",
@@ -10838,7 +11009,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 142444405,
+      "offset": 142649798,
       "before": "9a188e43",
       "after": "00000000",
       "entry": "data-common/ingame_particles.entities",
@@ -10846,7 +11017,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 142446744,
+      "offset": 142652137,
       "before": "00002042",
       "after": "00000000",
       "entry": "data-common/ingame_particles.entities",
@@ -10854,7 +11025,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 142937388,
+      "offset": 143142801,
       "before": "55c36b41",
       "after": "55c3eb40",
       "entry": "data-common/into_the_water_3.entities",
@@ -10862,7 +11033,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 142961574,
+      "offset": 143166987,
       "before": "55c36b41",
       "after": "55c3eb40",
       "entry": "data-common/into_the_water_3.entities",
@@ -10870,7 +11041,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 145042215,
+      "offset": 145247640,
       "before": "00000042",
       "after": "00008041",
       "entry": "data-common/intro.entities",
@@ -10878,7 +11049,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 146544503,
+      "offset": 146749928,
       "before": "00000042",
       "after": "00008041",
       "entry": "data-common/intro.entities",
@@ -10886,7 +11057,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 147655524,
+      "offset": 147860949,
       "before": "0000803f",
       "after": "0000003f",
       "entry": "data-common/intro.entities",
@@ -10894,7 +11065,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 148558970,
+      "offset": 148764432,
       "before": "0000c040",
       "after": "00004040",
       "entry": "data-common/island_friends.entities",
@@ -10902,7 +11073,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 148590873,
+      "offset": 148796347,
       "before": "00000043",
       "after": "00008042",
       "entry": "data-common/island_hopping.entities",
@@ -10910,7 +11081,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 150486391,
+      "offset": 150691913,
       "before": "0000a041",
       "after": "00002041",
       "entry": "data-common/juggle.entities",
@@ -10918,7 +11089,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 150620504,
+      "offset": 150826026,
       "before": "00000040",
       "after": "0000803f",
       "entry": "data-common/juggle.entities",
@@ -10926,7 +11097,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 150798960,
+      "offset": 151004482,
       "before": "0000a041",
       "after": "00002041",
       "entry": "data-common/juggle.entities",
@@ -10934,7 +11105,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 150807111,
+      "offset": 151012633,
       "before": "0000a041",
       "after": "00002041",
       "entry": "data-common/juggle.entities",
@@ -10942,7 +11113,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 151444793,
+      "offset": 151650351,
       "before": "00002042",
       "after": "0000a041",
       "entry": "data-common/killer_wizard.entities",
@@ -10950,7 +11121,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 152600517,
+      "offset": 152806099,
       "before": "00008041",
       "after": "00000041",
       "entry": "data-common/laser_stop_surprise.entities",
@@ -10958,7 +11129,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 154124557,
+      "offset": 154330175,
       "before": "00004842",
       "after": "0000c841",
       "entry": "data-common/learn_to_catch_v2.entities",
@@ -10966,7 +11137,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 154125885,
+      "offset": 154331503,
       "before": "00004842",
       "after": "0000c841",
       "entry": "data-common/learn_to_catch_v2.entities",
@@ -10974,7 +11145,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 154127224,
+      "offset": 154332842,
       "before": "00004842",
       "after": "0000c841",
       "entry": "data-common/learn_to_catch_v2.entities",
@@ -10982,7 +11153,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 158121733,
+      "offset": 158327496,
       "before": "00004041",
       "after": "0000c040",
       "entry": "data-common/little_faith_alt.entities",
@@ -10990,7 +11161,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 158377330,
+      "offset": 158583105,
       "before": "0000803f",
       "after": "0000003f",
       "entry": "data-common/loading_docks_v2.entities",
@@ -10998,7 +11169,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 158378726,
+      "offset": 158584501,
       "before": "00000040",
       "after": "0000803f",
       "entry": "data-common/loading_docks_v2.entities",
@@ -11006,7 +11177,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 158380082,
+      "offset": 158585857,
       "before": "00000040",
       "after": "0000803f",
       "entry": "data-common/loading_docks_v2.entities",
@@ -11014,7 +11185,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 158858045,
+      "offset": 159063844,
       "before": "0000c041",
       "after": "00004041",
       "entry": "data-common/long_platform_v2.entities",
@@ -11022,7 +11193,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 158859406,
+      "offset": 159065205,
       "before": "0000c041",
       "after": "00004041",
       "entry": "data-common/long_platform_v2.entities",
@@ -11030,7 +11201,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 169849089,
+      "offset": 170088283,
       "before": "00000043",
       "after": "00008042",
       "entry": "data-common/make_oneway.entities",
@@ -11038,7 +11209,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 171818137,
+      "offset": 172058489,
       "before": "0000c842",
       "after": "00004842",
       "entry": "data-common/mega_clone_v2.entities",
@@ -11046,7 +11217,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 172057005,
+      "offset": 172297357,
       "before": "0000c842",
       "after": "00004842",
       "entry": "data-common/mega_clone_v2.entities",
@@ -11054,7 +11225,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 172334768,
+      "offset": 172575120,
       "before": "0000c842",
       "after": "00004842",
       "entry": "data-common/mega_merge_v5.entities",
@@ -11062,7 +11233,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 172336063,
+      "offset": 172576415,
       "before": "0000c842",
       "after": "00004842",
       "entry": "data-common/mega_merge_v5.entities",
@@ -11070,7 +11241,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 173623323,
+      "offset": 175293520,
       "before": "00004042",
       "after": "0000c041",
       "entry": "data-common/menu_combo_heroes_water_a.entities",
@@ -11078,7 +11249,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 173624600,
+      "offset": 175294797,
       "before": "00000042",
       "after": "00008041",
       "entry": "data-common/menu_combo_heroes_water_a.entities",
@@ -11086,7 +11257,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 173626029,
+      "offset": 175296226,
       "before": "00000042",
       "after": "00008041",
       "entry": "data-common/menu_combo_heroes_water_a.entities",
@@ -11094,7 +11265,63 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 174957549,
+      "offset": 176485844,
+      "before": "00008043",
+      "after": "00000043",
+      "entry": "data-common/menu_heroes3_a.entities",
+      "entity_id": 99614726,
+      "field": "particles_per_second"
+    },
+    {
+      "offset": 176985320,
+      "before": "0000003f",
+      "after": "0000803e",
+      "entry": "data-common/menu_metamirrors_a.entities",
+      "entity_id": 105906574,
+      "field": "particles_per_second"
+    },
+    {
+      "offset": 177000733,
+      "before": "0000003f",
+      "after": "0000803e",
+      "entry": "data-common/menu_metamirrors_a.entities",
+      "entity_id": 105907155,
+      "field": "particles_per_second"
+    },
+    {
+      "offset": 177002184,
+      "before": "0000003f",
+      "after": "0000803e",
+      "entry": "data-common/menu_metamirrors_a.entities",
+      "entity_id": 105907156,
+      "field": "particles_per_second"
+    },
+    {
+      "offset": 177025303,
+      "before": "0000003f",
+      "after": "0000803e",
+      "entry": "data-common/menu_metamirrors_a.entities",
+      "entity_id": 83886099,
+      "field": "particles_per_second"
+    },
+    {
+      "offset": 177033128,
+      "before": "0000003f",
+      "after": "0000803e",
+      "entry": "data-common/menu_metamirrors_a.entities",
+      "entity_id": 83886327,
+      "field": "particles_per_second"
+    },
+    {
+      "offset": 177034579,
+      "before": "0000003f",
+      "after": "0000803e",
+      "entry": "data-common/menu_metamirrors_a.entities",
+      "entity_id": 83886328,
+      "field": "particles_per_second"
+    },
+    {
+      "offset": 177868003,
       "before": "00008041",
       "after": "00000041",
       "entry": "data-common/menu_promesst_a.entities",
@@ -11102,7 +11329,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 175324406,
+      "offset": 178234860,
       "before": "00008041",
       "after": "00000041",
       "entry": "data-common/menu_promesst_a.entities",
@@ -11110,7 +11337,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 176422505,
+      "offset": 179596541,
       "before": "00000041",
       "after": "00008040",
       "entry": "data-common/menu_sky_goblin_a.entities",
@@ -11118,7 +11345,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 176559317,
+      "offset": 179733353,
       "before": "00000041",
       "after": "00008040",
       "entry": "data-common/menu_sky_goblin_a.entities",
@@ -11126,7 +11353,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 178009075,
+      "offset": 181391229,
       "before": "0000c842",
       "after": "00004842",
       "entry": "data-common/menu_sky_mirror_a.entities",
@@ -11134,7 +11361,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 178010414,
+      "offset": 181392568,
       "before": "0000c842",
       "after": "00004842",
       "entry": "data-common/menu_sky_mirror_a.entities",
@@ -11142,7 +11369,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 178698913,
+      "offset": 182944805,
       "before": "00002041",
       "after": "0000a040",
       "entry": "data-common/menu_under_beam_computation_a.entities",
@@ -11150,7 +11377,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 178700302,
+      "offset": 182946194,
       "before": "0000a040",
       "after": "00002040",
       "entry": "data-common/menu_under_beam_computation_a.entities",
@@ -11158,7 +11385,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 178702652,
+      "offset": 182948544,
       "before": "00002041",
       "after": "0000a040",
       "entry": "data-common/menu_under_beam_computation_a.entities",
@@ -11166,7 +11393,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 178704041,
+      "offset": 182949933,
       "before": "0000a040",
       "after": "00002040",
       "entry": "data-common/menu_under_beam_computation_a.entities",
@@ -11174,7 +11401,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 178930401,
+      "offset": 183176293,
       "before": "0000a040",
       "after": "00002040",
       "entry": "data-common/menu_under_beam_computation_a.entities",
@@ -11182,7 +11409,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 178931769,
+      "offset": 183177661,
       "before": "00002041",
       "after": "0000a040",
       "entry": "data-common/menu_under_beam_computation_a.entities",
@@ -11190,7 +11417,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 180483335,
+      "offset": 184729263,
       "before": "00002041",
       "after": "0000a040",
       "entry": "data-common/menu_under_mirrors_artifacts_a.entities",
@@ -11198,7 +11425,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 180555713,
+      "offset": 184801641,
       "before": "0000003f",
       "after": "0000803e",
       "entry": "data-common/menu_under_mirrors_artifacts_a.entities",
@@ -11206,7 +11433,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 180557142,
+      "offset": 184803070,
       "before": "0000003f",
       "after": "0000803e",
       "entry": "data-common/menu_under_mirrors_artifacts_a.entities",
@@ -11214,7 +11441,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 180558571,
+      "offset": 184804499,
       "before": "0000003f",
       "after": "0000803e",
       "entry": "data-common/menu_under_mirrors_artifacts_a.entities",
@@ -11222,7 +11449,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 181345731,
+      "offset": 185591683,
       "before": "0000c042",
       "after": "00004042",
       "entry": "data-common/menu_under_skipping_misc_beams_a.entities",
@@ -11230,7 +11457,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 181347078,
+      "offset": 185593030,
       "before": "0000c042",
       "after": "00004042",
       "entry": "data-common/menu_under_skipping_misc_beams_a.entities",
@@ -11238,7 +11465,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 181415182,
+      "offset": 185661134,
       "before": "0000c042",
       "after": "00004042",
       "entry": "data-common/menu_under_skipping_misc_beams_a.entities",
@@ -11246,7 +11473,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 183338504,
+      "offset": 187584456,
       "before": "00000040",
       "after": "0000803f",
       "entry": "data-common/metamirror_different_dir_alt.entities",
@@ -11254,7 +11481,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 183444037,
+      "offset": 187689989,
       "before": "0000003f",
       "after": "0000803e",
       "entry": "data-common/metamirror_same_dir_2_alt_2.entities",
@@ -11262,7 +11489,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 183572617,
+      "offset": 187818569,
       "before": "0000003f",
       "after": "0000803e",
       "entry": "data-common/metamirror_same_dir_3_alt_2.entities",
@@ -11270,7 +11497,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 183574057,
+      "offset": 187820009,
       "before": "0000003f",
       "after": "0000803e",
       "entry": "data-common/metamirror_same_dir_3_alt_2.entities",
@@ -11278,7 +11505,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 183575497,
+      "offset": 187821449,
       "before": "0000003f",
       "after": "0000803e",
       "entry": "data-common/metamirror_same_dir_3_alt_2.entities",
@@ -11286,7 +11513,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 183704200,
+      "offset": 187950152,
       "before": "0000003f",
       "after": "0000803e",
       "entry": "data-common/metamirror_same_dir_5_alt.entities",
@@ -11294,7 +11521,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 183705640,
+      "offset": 187951592,
       "before": "0000003f",
       "after": "0000803e",
       "entry": "data-common/metamirror_same_dir_5_alt.entities",
@@ -11302,7 +11529,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 183762553,
+      "offset": 188008505,
       "before": "0000003f",
       "after": "0000803e",
       "entry": "data-common/metamirror_same_dir_v2.entities",
@@ -11310,7 +11537,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 183865096,
+      "offset": 188111048,
       "before": "0000003f",
       "after": "0000803e",
       "entry": "data-common/metamirror_same_dir_v2.entities",
@@ -11318,7 +11545,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 183866536,
+      "offset": 188112488,
       "before": "0000003f",
       "after": "0000803e",
       "entry": "data-common/metamirror_same_dir_v2.entities",
@@ -11326,7 +11553,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 188999845,
+      "offset": 193249331,
       "before": "00000041",
       "after": "00008040",
       "entry": "data-common/mirror_motion.entities",
@@ -11334,7 +11561,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 191741666,
+      "offset": 195989462,
       "before": "00000040",
       "after": "0000803f",
       "entry": "data-common/mission_impossible.entities",
@@ -11342,7 +11569,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 191743038,
+      "offset": 195990834,
       "before": "00000040",
       "after": "0000803f",
       "entry": "data-common/mission_impossible.entities",
@@ -11350,7 +11577,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 191744399,
+      "offset": 195992195,
       "before": "00000040",
       "after": "0000803f",
       "entry": "data-common/mission_impossible.entities",
@@ -11358,7 +11585,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 191745771,
+      "offset": 195993567,
       "before": "00000040",
       "after": "0000803f",
       "entry": "data-common/mission_impossible.entities",
@@ -11366,7 +11593,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 191786863,
+      "offset": 196034659,
       "before": "00000040",
       "after": "0000803f",
       "entry": "data-common/mission_impossible.entities",
@@ -11374,7 +11601,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 191788235,
+      "offset": 196036031,
       "before": "00000040",
       "after": "0000803f",
       "entry": "data-common/mission_impossible.entities",
@@ -11382,7 +11609,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 191789607,
+      "offset": 196037403,
       "before": "00000040",
       "after": "0000803f",
       "entry": "data-common/mission_impossible.entities",
@@ -11390,7 +11617,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 191790979,
+      "offset": 196038775,
       "before": "00000040",
       "after": "0000803f",
       "entry": "data-common/mission_impossible.entities",
@@ -11398,7 +11625,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 191792351,
+      "offset": 196040147,
       "before": "00000040",
       "after": "0000803f",
       "entry": "data-common/mission_impossible.entities",
@@ -11406,7 +11633,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 192031719,
+      "offset": 196279515,
       "before": "0000c042",
       "after": "00004042",
       "entry": "data-common/mobile_cover_2.entities",
@@ -11414,7 +11641,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 192033066,
+      "offset": 196280862,
       "before": "0000c042",
       "after": "00004042",
       "entry": "data-common/mobile_cover_2.entities",
@@ -11422,7 +11649,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 192603320,
+      "offset": 196851128,
       "before": "00002041",
       "after": "0000a040",
       "entry": "data-common/monster_drop.entities",
@@ -11430,7 +11657,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 192604657,
+      "offset": 196852465,
       "before": "00002041",
       "after": "0000a040",
       "entry": "data-common/monster_drop.entities",
@@ -11438,7 +11665,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 192797625,
+      "offset": 197045433,
       "before": "00002041",
       "after": "0000a040",
       "entry": "data-common/monster_drop.entities",
@@ -11446,7 +11673,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 192818442,
+      "offset": 197066250,
       "before": "00002041",
       "after": "0000a040",
       "entry": "data-common/monster_drop.entities",
@@ -11454,7 +11681,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 192823195,
+      "offset": 197071003,
       "before": "0000a040",
       "after": "00002040",
       "entry": "data-common/monster_drop.entities",
@@ -11462,7 +11689,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 192865435,
+      "offset": 197113243,
       "before": "0000a040",
       "after": "00002040",
       "entry": "data-common/monster_drop.entities",
@@ -11470,7 +11697,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 192869947,
+      "offset": 197117755,
       "before": "00002041",
       "after": "0000a040",
       "entry": "data-common/monster_drop.entities",
@@ -11478,7 +11705,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 192871630,
+      "offset": 197119438,
       "before": "0000a040",
       "after": "00002040",
       "entry": "data-common/monster_drop.entities",
@@ -11486,7 +11713,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 192874474,
+      "offset": 197122282,
       "before": "00002041",
       "after": "0000a040",
       "entry": "data-common/monster_drop.entities",
@@ -11494,7 +11721,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 192877760,
+      "offset": 197125568,
       "before": "0000a040",
       "after": "00002040",
       "entry": "data-common/monster_drop.entities",
@@ -11502,7 +11729,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 192886293,
+      "offset": 197134101,
       "before": "00002041",
       "after": "0000a040",
       "entry": "data-common/monster_drop.entities",
@@ -11510,7 +11737,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 192888596,
+      "offset": 197136404,
       "before": "0000a040",
       "after": "00002040",
       "entry": "data-common/monster_drop.entities",
@@ -11518,7 +11745,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 192901135,
+      "offset": 197148943,
       "before": "00002041",
       "after": "0000a040",
       "entry": "data-common/monster_drop.entities",
@@ -11526,7 +11753,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 192902818,
+      "offset": 197150626,
       "before": "0000a040",
       "after": "00002040",
       "entry": "data-common/monster_drop.entities",
@@ -11534,7 +11761,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 192973326,
+      "offset": 197221134,
       "before": "00002041",
       "after": "0000a040",
       "entry": "data-common/monster_drop.entities",
@@ -11542,7 +11769,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 192974663,
+      "offset": 197222471,
       "before": "00002041",
       "after": "0000a040",
       "entry": "data-common/monster_drop.entities",
@@ -11550,7 +11777,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 193303075,
+      "offset": 197550895,
       "before": "0000c041",
       "after": "00004041",
       "entry": "data-common/monster_mover.entities",
@@ -11558,7 +11785,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 193526577,
+      "offset": 197774397,
       "before": "00000042",
       "after": "00008041",
       "entry": "data-common/monster_mover.entities",
@@ -11566,7 +11793,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 193527933,
+      "offset": 197775753,
       "before": "0000c041",
       "after": "00004041",
       "entry": "data-common/monster_mover.entities",
@@ -11574,7 +11801,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 193529313,
+      "offset": 197777133,
       "before": "0000c041",
       "after": "00004041",
       "entry": "data-common/monster_mover.entities",
@@ -11582,7 +11809,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 195932832,
+      "offset": 200180770,
       "before": "00001041",
       "after": "00009040",
       "entry": "data-common/moving_a_mirror.entities",
@@ -11590,7 +11817,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 195934020,
+      "offset": 200181958,
       "before": "00001041",
       "after": "00009040",
       "entry": "data-common/moving_a_mirror.entities",
@@ -11598,7 +11825,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 195935208,
+      "offset": 200183146,
       "before": "00001041",
       "after": "00009040",
       "entry": "data-common/moving_a_mirror.entities",
@@ -11606,7 +11833,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 196122012,
+      "offset": 200369962,
       "before": "0c133942",
       "after": "0c13b941",
       "entry": "data-common/moving_bridge.entities",
@@ -11614,7 +11841,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 200150628,
+      "offset": 204397639,
       "before": "00000040",
       "after": "0000803f",
       "entry": "data-common/new_cleric_fly.entities",
@@ -11622,7 +11849,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 200151904,
+      "offset": 204398915,
       "before": "00000040",
       "after": "0000803f",
       "entry": "data-common/new_cleric_fly.entities",
@@ -11630,7 +11857,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 200153747,
+      "offset": 204400758,
       "before": "00004040",
       "after": "0000c03f",
       "entry": "data-common/new_cleric_fly.entities",
@@ -11638,7 +11865,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 200155221,
+      "offset": 204402232,
       "before": "00008041",
       "after": "00000041",
       "entry": "data-common/new_cleric_fly.entities",
@@ -11646,7 +11873,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 200362705,
+      "offset": 204609716,
       "before": "00004040",
       "after": "0000c03f",
       "entry": "data-common/new_cleric_fly.entities",
@@ -11654,7 +11881,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 200363989,
+      "offset": 204611000,
       "before": "00008041",
       "after": "00000041",
       "entry": "data-common/new_cleric_fly.entities",
@@ -11662,7 +11889,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 200933808,
+      "offset": 205180831,
       "before": "0000c041",
       "after": "00004041",
       "entry": "data-common/new_way_mirror_later.entities",
@@ -11670,7 +11897,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 200935125,
+      "offset": 205182148,
       "before": "0000c041",
       "after": "00004041",
       "entry": "data-common/new_way_mirror_later.entities",
@@ -11678,7 +11905,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 203528512,
+      "offset": 207775595,
       "before": "00000042",
       "after": "00008041",
       "entry": "data-common/on_command.entities",
@@ -11686,7 +11913,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 203529848,
+      "offset": 207776931,
       "before": "00008042",
       "after": "00000042",
       "entry": "data-common/on_command.entities",
@@ -11694,7 +11921,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 203531425,
+      "offset": 207778508,
       "before": "00008041",
       "after": "00000041",
       "entry": "data-common/on_command.entities",
@@ -11702,7 +11929,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 203805207,
+      "offset": 208052290,
       "before": "00008041",
       "after": "00000041",
       "entry": "data-common/on_command.entities",
@@ -11710,7 +11937,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 203853164,
+      "offset": 208100259,
       "before": "0000e040",
       "after": "00006040",
       "entry": "data-common/on_the_rocks.entities",
@@ -11718,7 +11945,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 203854520,
+      "offset": 208101615,
       "before": "0000e040",
       "after": "00006040",
       "entry": "data-common/on_the_rocks.entities",
@@ -11726,7 +11953,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 203855876,
+      "offset": 208102971,
       "before": "0000e040",
       "after": "00006040",
       "entry": "data-common/on_the_rocks.entities",
@@ -11734,7 +11961,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 204352945,
+      "offset": 208600052,
       "before": "00000042",
       "after": "00008041",
       "entry": "data-common/one_bird_two_stones.entities",
@@ -11742,7 +11969,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 204964749,
+      "offset": 209211892,
       "before": "00000c42",
       "after": "00008c41",
       "entry": "data-common/one_of_each.entities",
@@ -11750,7 +11977,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 205027145,
+      "offset": 209274288,
       "before": "00004042",
       "after": "0000c041",
       "entry": "data-common/one_of_each.entities",
@@ -11758,7 +11985,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 205047637,
+      "offset": 209294780,
       "before": "0000a040",
       "after": "00002040",
       "entry": "data-common/one_of_each.entities",
@@ -11766,7 +11993,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 205048689,
+      "offset": 209295832,
       "before": "00008040",
       "after": "00000040",
       "entry": "data-common/one_of_each.entities",
@@ -11774,7 +12001,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 205050137,
+      "offset": 209297280,
       "before": "00004041",
       "after": "0000c040",
       "entry": "data-common/one_of_each.entities",
@@ -11782,7 +12009,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 205051189,
+      "offset": 209298332,
       "before": "00008041",
       "after": "00000041",
       "entry": "data-common/one_of_each.entities",
@@ -11790,7 +12017,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 205057718,
+      "offset": 209304861,
       "before": "0000a042",
       "after": "00002042",
       "entry": "data-common/one_of_each.entities",
@@ -11798,7 +12025,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 205151096,
+      "offset": 209398239,
       "before": "00004042",
       "after": "0000c041",
       "entry": "data-common/one_of_each.entities",
@@ -11806,7 +12033,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 205153872,
+      "offset": 209401015,
       "before": "0000a040",
       "after": "00002040",
       "entry": "data-common/one_of_each.entities",
@@ -11814,7 +12041,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 205154896,
+      "offset": 209402039,
       "before": "0000c841",
       "after": "00004841",
       "entry": "data-common/one_of_each.entities",
@@ -11822,7 +12049,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 205155920,
+      "offset": 209403063,
       "before": "00007041",
       "after": "0000f040",
       "entry": "data-common/one_of_each.entities",
@@ -11830,7 +12057,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 205156944,
+      "offset": 209404087,
       "before": "0000a041",
       "after": "00002041",
       "entry": "data-common/one_of_each.entities",
@@ -11838,7 +12065,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 212688283,
+      "offset": 216939080,
       "before": "00002041",
       "after": "0000a040",
       "entry": "data-common/overworld.entities",
@@ -11846,7 +12073,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 214317727,
+      "offset": 218569390,
       "before": "00002041",
       "after": "0000a040",
       "entry": "data-common/overworld.entities",
@@ -11854,7 +12081,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 214444652,
+      "offset": 218696320,
       "before": "00004040",
       "after": "0000c03f",
       "entry": "data-common/overworld.entities",
@@ -11862,7 +12089,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 214489242,
+      "offset": 218740930,
       "before": "0000c842",
       "after": "00004842",
       "entry": "data-common/overworld.entities",
@@ -11870,7 +12097,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 214612586,
+      "offset": 218864314,
       "before": "0000c042",
       "after": "00004042",
       "entry": "data-common/overworld.entities",
@@ -11878,7 +12105,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 217972095,
+      "offset": 222227600,
       "before": "0000c041",
       "after": "00004041",
       "entry": "data-common/overworld.entities",
@@ -11886,7 +12113,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 219074762,
+      "offset": 223330778,
       "before": "00000042",
       "after": "00000000",
       "entry": "data-common/overworld.entities",
@@ -11894,7 +12121,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 219201151,
+      "offset": 223457172,
       "before": "00000041",
       "after": "00008040",
       "entry": "data-common/overworld.entities",
@@ -11902,7 +12129,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 221525704,
+      "offset": 225783805,
       "before": "0000003f",
       "after": "0000803e",
       "entry": "data-common/overworld.entities",
@@ -11910,7 +12137,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 221568821,
+      "offset": 225826947,
       "before": "0000c842",
       "after": "00004842",
       "entry": "data-common/overworld.entities",
@@ -11918,7 +12145,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 223954450,
+      "offset": 228215747,
       "before": "00000042",
       "after": "00000000",
       "entry": "data-common/overworld.entities",
@@ -11926,7 +12153,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 224384304,
+      "offset": 228645687,
       "before": "00000043",
       "after": "00008042",
       "entry": "data-common/overworld.entities",
@@ -11934,7 +12161,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 226994342,
+      "offset": 231259655,
       "before": "00000042",
       "after": "00000000",
       "entry": "data-common/overworld.entities",
@@ -11942,7 +12169,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 228616097,
+      "offset": 232882513,
       "before": "00000042",
       "after": "00000000",
       "entry": "data-common/overworld.entities",
@@ -11950,7 +12177,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 229648170,
+      "offset": 233914841,
       "before": "0000c842",
       "after": "00004842",
       "entry": "data-common/overworld.entities",
@@ -11958,7 +12185,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 230234803,
+      "offset": 234502106,
       "before": "00000042",
       "after": "00000000",
       "entry": "data-common/overworld.entities",
@@ -11966,7 +12193,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 232152800,
+      "offset": 236420908,
       "before": "00002041",
       "after": "0000a040",
       "entry": "data-common/overworld.entities",
@@ -11974,7 +12201,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 232277033,
+      "offset": 236545156,
       "before": "00004040",
       "after": "0000c03f",
       "entry": "data-common/overworld.entities",
@@ -11982,7 +12209,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 232440976,
+      "offset": 236709164,
       "before": "0000c042",
       "after": "00004042",
       "entry": "data-common/overworld.entities",
@@ -11990,7 +12217,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 233474798,
+      "offset": 237744132,
       "before": "00000042",
       "after": "00000000",
       "entry": "data-common/overworld.entities",
@@ -11998,7 +12225,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 235112811,
+      "offset": 239383005,
       "before": "00000042",
       "after": "00000000",
       "entry": "data-common/overworld.entities",
@@ -12006,7 +12233,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 236713502,
+      "offset": 240984870,
       "before": "00000042",
       "after": "00000000",
       "entry": "data-common/overworld.entities",
@@ -12014,7 +12241,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 237508375,
+      "offset": 241780643,
       "before": "0000c042",
       "after": "00004042",
       "entry": "data-common/overworld.entities",
@@ -12022,7 +12249,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 238293006,
+      "offset": 242565245,
       "before": "00000041",
       "after": "00008040",
       "entry": "data-common/overworld.entities",
@@ -12030,7 +12257,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 238343412,
+      "offset": 242615651,
       "before": "00000042",
       "after": "00000000",
       "entry": "data-common/overworld.entities",
@@ -12038,7 +12265,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 239925574,
+      "offset": 244199186,
       "before": "00000042",
       "after": "00000000",
       "entry": "data-common/overworld.entities",
@@ -12046,7 +12273,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 240137520,
+      "offset": 244411109,
       "before": "00000042",
       "after": "00000000",
       "entry": "data-common/overworld.entities",
@@ -12054,7 +12281,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 241537995,
+      "offset": 245812581,
       "before": "00000042",
       "after": "00000000",
       "entry": "data-common/overworld.entities",
@@ -12062,7 +12289,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 243133858,
+      "offset": 247409108,
       "before": "00000042",
       "after": "00000000",
       "entry": "data-common/overworld.entities",
@@ -12070,7 +12297,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 243412371,
+      "offset": 247687626,
       "before": "00000043",
       "after": "00008042",
       "entry": "data-common/overworld.entities",
@@ -12078,7 +12305,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 244192316,
+      "offset": 248468265,
       "before": "0000c842",
       "after": "00004842",
       "entry": "data-common/overworld.entities",
@@ -12086,7 +12313,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 244466345,
+      "offset": 248742286,
       "before": "00007041",
       "after": "0000f040",
       "entry": "data-common/overworld.entities",
@@ -12094,7 +12321,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 244742009,
+      "offset": 249017999,
       "before": "00000042",
       "after": "00000000",
       "entry": "data-common/overworld.entities",
@@ -12102,7 +12329,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 245322846,
+      "offset": 249598941,
       "before": "0000c042",
       "after": "00004042",
       "entry": "data-common/overworld.entities",
@@ -12110,7 +12337,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 246328562,
+      "offset": 250604891,
       "before": "00000042",
       "after": "00000000",
       "entry": "data-common/overworld.entities",
@@ -12118,7 +12345,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 246606483,
+      "offset": 250882827,
       "before": "00000043",
       "after": "00008042",
       "entry": "data-common/overworld.entities",
@@ -12126,7 +12353,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 246912519,
+      "offset": 251188943,
       "before": "0000c042",
       "after": "00004042",
       "entry": "data-common/overworld.entities",
@@ -12134,7 +12361,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 247951129,
+      "offset": 252227387,
       "before": "00000042",
       "after": "00000000",
       "entry": "data-common/overworld.entities",
@@ -12142,7 +12369,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 248437177,
+      "offset": 252713525,
       "before": "0000c041",
       "after": "00004041",
       "entry": "data-common/overworld.entities",
@@ -12150,7 +12377,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 248527423,
+      "offset": 252803786,
       "before": "0000c042",
       "after": "00004042",
       "entry": "data-common/overworld.entities",
@@ -12158,7 +12385,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 249876334,
+      "offset": 254152355,
       "before": "00002041",
       "after": "0000a040",
       "entry": "data-common/overworld.entities",
@@ -12166,7 +12393,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 251167718,
+      "offset": 255445649,
       "before": "00000042",
       "after": "00000000",
       "entry": "data-common/overworld.entities",
@@ -12174,7 +12401,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 251735418,
+      "offset": 256013439,
       "before": "0000c042",
       "after": "00004042",
       "entry": "data-common/overworld.entities",
@@ -12182,7 +12409,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 252986354,
+      "offset": 257264338,
       "before": "00000042",
       "after": "00000000",
       "entry": "data-common/overworld.entities",
@@ -12190,7 +12417,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 257983150,
+      "offset": 262260457,
       "before": "00004040",
       "after": "0000c03f",
       "entry": "data-common/overworld.entities",
@@ -12198,7 +12425,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 259600270,
+      "offset": 263877953,
       "before": "00004040",
       "after": "0000c03f",
       "entry": "data-common/overworld.entities",
@@ -12206,7 +12433,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 272421631,
+      "offset": 276705932,
       "before": "00000043",
       "after": "00008042",
       "entry": "data-common/overworld.entities",
@@ -12214,7 +12441,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 272584004,
+      "offset": 276868315,
       "before": "00004040",
       "after": "0000c03f",
       "entry": "data-common/overworld.entities",
@@ -12222,7 +12449,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 276443998,
+      "offset": 280731541,
       "before": "0000c842",
       "after": "00004842",
       "entry": "data-common/overworld.entities",
@@ -12230,7 +12457,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 277946219,
+      "offset": 282234188,
       "before": "00000041",
       "after": "00008040",
       "entry": "data-common/pachinko_rescue_w.entities",
@@ -12238,7 +12465,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 278095872,
+      "offset": 282383841,
       "before": "0000003f",
       "after": "0000803e",
       "entry": "data-common/pachinko_rescue_w.entities",
@@ -12246,7 +12473,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 278097301,
+      "offset": 282385270,
       "before": "0000003f",
       "after": "0000803e",
       "entry": "data-common/pachinko_rescue_w.entities",
@@ -12254,7 +12481,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 278098730,
+      "offset": 282386699,
       "before": "0000003f",
       "after": "0000803e",
       "entry": "data-common/pachinko_rescue_w.entities",
@@ -12262,7 +12489,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 278380703,
+      "offset": 282668684,
       "before": "0000a041",
       "after": "00002041",
       "entry": "data-common/partial_pull.entities",
@@ -12270,7 +12497,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 280101769,
+      "offset": 284389798,
       "before": "0000c842",
       "after": "00004842",
       "entry": "data-common/pillars.entities",
@@ -12278,7 +12505,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 280103108,
+      "offset": 284391137,
       "before": "0000c842",
       "after": "00004842",
       "entry": "data-common/pillars.entities",
@@ -12286,7 +12513,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 281495068,
+      "offset": 285783145,
       "before": "0000a041",
       "after": "00002041",
       "entry": "data-common/plus_signs_v3.entities",
@@ -12294,7 +12521,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 281496751,
+      "offset": 285784828,
       "before": "0000a041",
       "after": "00002041",
       "entry": "data-common/plus_signs_v3.entities",
@@ -12302,7 +12529,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 281498145,
+      "offset": 285786222,
       "before": "00002041",
       "after": "0000a040",
       "entry": "data-common/plus_signs_v3.entities",
@@ -12310,7 +12537,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 282345491,
+      "offset": 286633580,
       "before": "00004040",
       "after": "0000c03f",
       "entry": "data-common/pole_vault.entities",
@@ -12318,7 +12545,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 282346775,
+      "offset": 286634864,
       "before": "00004040",
       "after": "0000c03f",
       "entry": "data-common/pole_vault.entities",
@@ -12326,7 +12553,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 282348059,
+      "offset": 286636148,
       "before": "00004040",
       "after": "0000c03f",
       "entry": "data-common/pole_vault.entities",
@@ -12334,7 +12561,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 282740103,
+      "offset": 287028204,
       "before": "0000e040",
       "after": "00006040",
       "entry": "data-common/pool_pal_v2.entities",
@@ -12342,7 +12569,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 282741660,
+      "offset": 287029761,
       "before": "0000e040",
       "after": "00006040",
       "entry": "data-common/pool_pal_v2.entities",
@@ -12350,7 +12577,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 283155300,
+      "offset": 287443413,
       "before": "0000c041",
       "after": "00004041",
       "entry": "data-common/portable_stairs.entities",
@@ -12358,7 +12585,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 283822184,
+      "offset": 288110321,
       "before": "00000042",
       "after": "00000000",
       "entry": "data-common/priest_3d_goblin_pass.entities",
@@ -12366,7 +12593,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 283825015,
+      "offset": 288113152,
       "before": "00000042",
       "after": "00000000",
       "entry": "data-common/priest_3d_goblin_pass.entities",
@@ -12374,7 +12601,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 285570146,
+      "offset": 289858319,
       "before": "00000042",
       "after": "00000000",
       "entry": "data-common/priest_two_warriors_v3.entities",
@@ -12382,7 +12609,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 285664592,
+      "offset": 289952765,
       "before": "00000042",
       "after": "00000000",
       "entry": "data-common/priest_two_warriors_v3.entities",
@@ -12390,7 +12617,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 285794535,
+      "offset": 290082708,
       "before": "00000042",
       "after": "00000000",
       "entry": "data-common/priest_two_warriors_v3.entities",
@@ -12398,7 +12625,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 285795952,
+      "offset": 290084125,
       "before": "00000042",
       "after": "00000000",
       "entry": "data-common/priest_two_warriors_v3.entities",
@@ -12406,7 +12633,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 286308533,
+      "offset": 290596730,
       "before": "0000e040",
       "after": "00006040",
       "entry": "data-common/priest_water_back_goblin.entities",
@@ -12414,7 +12641,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 286670659,
+      "offset": 290958868,
       "before": "0000e040",
       "after": "00006040",
       "entry": "data-common/priest_water_back_place_v3.entities",
@@ -12422,7 +12649,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 288171552,
+      "offset": 292459810,
       "before": "00000043",
       "after": "00008042",
       "entry": "data-common/promesst1_streamlined.entities",
@@ -12430,7 +12657,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 288188364,
+      "offset": 292476622,
       "before": "00000043",
       "after": "00008042",
       "entry": "data-common/promesst1_streamlined.entities",
@@ -12438,7 +12665,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 288189399,
+      "offset": 292477657,
       "before": "00000043",
       "after": "00008042",
       "entry": "data-common/promesst1_streamlined.entities",
@@ -12446,7 +12673,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 288190434,
+      "offset": 292478692,
       "before": "00000043",
       "after": "00008042",
       "entry": "data-common/promesst1_streamlined.entities",
@@ -12454,7 +12681,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 289206577,
+      "offset": 293494835,
       "before": "00002041",
       "after": "0000a040",
       "entry": "data-common/promesst2.5_deeper.entities",
@@ -12462,7 +12689,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 289207971,
+      "offset": 293496229,
       "before": "00002041",
       "after": "0000a040",
       "entry": "data-common/promesst2.5_deeper.entities",
@@ -12470,7 +12697,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 289209365,
+      "offset": 293497623,
       "before": "00002041",
       "after": "0000a040",
       "entry": "data-common/promesst2.5_deeper.entities",
@@ -12478,7 +12705,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 289210759,
+      "offset": 293499017,
       "before": "00002041",
       "after": "0000a040",
       "entry": "data-common/promesst2.5_deeper.entities",
@@ -12486,7 +12713,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 289324433,
+      "offset": 293612691,
       "before": "00002041",
       "after": "0000a040",
       "entry": "data-common/promesst2.5_deeper.entities",
@@ -12494,7 +12721,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 289686483,
+      "offset": 293975761,
       "before": "00000043",
       "after": "00008042",
       "entry": "data-common/promesst2_streamlined.entities",
@@ -12502,7 +12729,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 289687518,
+      "offset": 293976796,
       "before": "00000043",
       "after": "00008042",
       "entry": "data-common/promesst2_streamlined.entities",
@@ -12510,7 +12737,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 289688553,
+      "offset": 293977831,
       "before": "00000043",
       "after": "00008042",
       "entry": "data-common/promesst2_streamlined.entities",
@@ -12518,7 +12745,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 289689588,
+      "offset": 293978866,
       "before": "00000043",
       "after": "00008042",
       "entry": "data-common/promesst2_streamlined.entities",
@@ -12526,7 +12753,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 289946348,
+      "offset": 294235626,
       "before": "0000003f",
       "after": "0000803e",
       "entry": "data-common/promesst2_streamlined.entities",
@@ -12534,7 +12761,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 289947777,
+      "offset": 294237055,
       "before": "0000003f",
       "after": "0000803e",
       "entry": "data-common/promesst2_streamlined.entities",
@@ -12542,7 +12769,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 291057764,
+      "offset": 295347042,
       "before": "00000043",
       "after": "00008042",
       "entry": "data-common/promesst2_streamlined.entities",
@@ -12550,7 +12777,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 291058799,
+      "offset": 295348077,
       "before": "00000043",
       "after": "00008042",
       "entry": "data-common/promesst2_streamlined.entities",
@@ -12558,7 +12785,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 291059834,
+      "offset": 295349112,
       "before": "00000043",
       "after": "00008042",
       "entry": "data-common/promesst2_streamlined.entities",
@@ -12566,7 +12793,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 291060869,
+      "offset": 295350147,
       "before": "00000043",
       "after": "00008042",
       "entry": "data-common/promesst2_streamlined.entities",
@@ -12574,7 +12801,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 293425666,
+      "offset": 297715263,
       "before": "00000041",
       "after": "00008040",
       "entry": "data-common/pugo.entities",
@@ -12582,7 +12809,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 293458415,
+      "offset": 297748024,
       "before": "00008040",
       "after": "00000040",
       "entry": "data-common/pull_it_v4.entities",
@@ -12590,7 +12817,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 293596932,
+      "offset": 297886541,
       "before": "00008040",
       "after": "00000040",
       "entry": "data-common/pull_it_v4.entities",
@@ -12598,7 +12825,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 293599472,
+      "offset": 297889081,
       "before": "00008040",
       "after": "00000040",
       "entry": "data-common/pull_it_v4.entities",
@@ -12606,7 +12833,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 293786769,
+      "offset": 298066347,
       "before": "0000c042",
       "after": "00004042",
       "entry": "data-common/pull_skip_twins_v3.entities",
@@ -12614,7 +12841,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 293788018,
+      "offset": 298067596,
       "before": "00008040",
       "after": "00000040",
       "entry": "data-common/pull_skip_twins_v3.entities",
@@ -12622,7 +12849,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 293788802,
+      "offset": 298068380,
       "before": "00008040",
       "after": "00000040",
       "entry": "data-common/pull_skip_twins_v3.entities",
@@ -12630,7 +12857,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 293789586,
+      "offset": 298069164,
       "before": "00008040",
       "after": "00000040",
       "entry": "data-common/pull_skip_twins_v3.entities",
@@ -12638,7 +12865,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 294076938,
+      "offset": 298311931,
       "before": "00000042",
       "after": "00008041",
       "entry": "data-common/pull_teamwork_alt.entities",
@@ -12646,7 +12873,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 294085107,
+      "offset": 298319858,
       "before": "00008040",
       "after": "00000040",
       "entry": "data-common/pull_teamwork_alt.entities",
@@ -12654,7 +12881,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 294115217,
+      "offset": 298347968,
       "before": "00008040",
       "after": "00000040",
       "entry": "data-common/pull_teamwork_alt.entities",
@@ -12662,7 +12889,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 294128665,
+      "offset": 298360558,
       "before": "00008040",
       "after": "00000040",
       "entry": "data-common/pull_teamwork_alt.entities",
@@ -12670,7 +12897,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 294155125,
+      "offset": 298385544,
       "before": "00008040",
       "after": "00000040",
       "entry": "data-common/pull_teamwork_alt.entities",
@@ -12678,7 +12905,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 294218477,
+      "offset": 298444221,
       "before": "00008040",
       "after": "00000040",
       "entry": "data-common/pull_teamwork_alt.entities",
@@ -12686,7 +12913,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 298105051,
+      "offset": 302332242,
       "before": "00004042",
       "after": "0000c041",
       "entry": "data-common/push_against.entities",
@@ -12694,7 +12921,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 298276804,
+      "offset": 302503995,
       "before": "0000a841",
       "after": "00000000",
       "entry": "data-common/push_against.entities",
@@ -12702,7 +12929,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 298294022,
+      "offset": 302521213,
       "before": "0000a841",
       "after": "00000000",
       "entry": "data-common/push_against.entities",
@@ -12710,7 +12937,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 298297370,
+      "offset": 302524561,
       "before": "0000a841",
       "after": "00000000",
       "entry": "data-common/push_against.entities",
@@ -12718,7 +12945,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 298299840,
+      "offset": 302527031,
       "before": "0000a841",
       "after": "00000000",
       "entry": "data-common/push_against.entities",
@@ -12726,7 +12953,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 298303465,
+      "offset": 302530656,
       "before": "0000a841",
       "after": "00000000",
       "entry": "data-common/push_against.entities",
@@ -12734,7 +12961,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 298391137,
+      "offset": 302618340,
       "before": "0000c041",
       "after": "00004041",
       "entry": "data-common/push_and_pull_zach.entities",
@@ -12742,7 +12969,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 298991704,
+      "offset": 303218931,
       "before": "0000c041",
       "after": "00004041",
       "entry": "data-common/push_down_v2.entities",
@@ -12750,7 +12977,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 298993345,
+      "offset": 303220572,
       "before": "0000c041",
       "after": "00004041",
       "entry": "data-common/push_down_v2.entities",
@@ -12758,7 +12985,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 298994640,
+      "offset": 303221867,
       "before": "0000c041",
       "after": "00004041",
       "entry": "data-common/push_down_v2.entities",
@@ -12766,7 +12993,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 298995935,
+      "offset": 303223162,
       "before": "0000c041",
       "after": "00004041",
       "entry": "data-common/push_down_v2.entities",
@@ -12774,7 +13001,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 298997230,
+      "offset": 303224457,
       "before": "0000c041",
       "after": "00004041",
       "entry": "data-common/push_down_v2.entities",
@@ -12782,7 +13009,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 300995454,
+      "offset": 305222729,
       "before": "00008041",
       "after": "00000041",
       "entry": "data-common/put_down_roots_v3.entities",
@@ -12790,7 +13017,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 301337370,
+      "offset": 305564682,
       "before": "00008041",
       "after": "00000041",
       "entry": "data-common/quad_torch.entities",
@@ -12798,7 +13025,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 301363692,
+      "offset": 305591041,
       "before": "00008041",
       "after": "00000041",
       "entry": "data-common/quad_torch_v1.entities",
@@ -12806,7 +13033,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 301393112,
+      "offset": 305620461,
       "before": "00008041",
       "after": "00000041",
       "entry": "data-common/quadrants.entities",
@@ -12814,7 +13041,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 301396453,
+      "offset": 305623802,
       "before": "00008041",
       "after": "00000041",
       "entry": "data-common/quadrants.entities",
@@ -12822,7 +13049,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 301397754,
+      "offset": 305625103,
       "before": "00000042",
       "after": "00008041",
       "entry": "data-common/quadrants.entities",
@@ -12830,7 +13057,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 301399022,
+      "offset": 305626371,
       "before": "00000042",
       "after": "00008041",
       "entry": "data-common/quadrants.entities",
@@ -12838,7 +13065,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 302176142,
+      "offset": 306403515,
       "before": "0000c041",
       "after": "00004041",
       "entry": "data-common/quick_redirect_v5.entities",
@@ -12846,7 +13073,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 305279147,
+      "offset": 309506640,
       "before": "00000041",
       "after": "00008040",
       "entry": "data-common/regular_mirror_v4.entities",
@@ -12854,7 +13081,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 305280357,
+      "offset": 309507850,
       "before": "00001041",
       "after": "00009040",
       "entry": "data-common/regular_mirror_v4.entities",
@@ -12862,7 +13089,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 305779836,
+      "offset": 310007385,
       "before": "00002042",
       "after": "0000a041",
       "entry": "data-common/repel.entities",
@@ -12870,7 +13097,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 305803536,
+      "offset": 310031085,
       "before": "00000041",
       "after": "00008040",
       "entry": "data-common/repel.entities",
@@ -12878,7 +13105,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 305804824,
+      "offset": 310032373,
       "before": "00008040",
       "after": "00000040",
       "entry": "data-common/repel.entities",
@@ -12886,7 +13113,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 305806471,
+      "offset": 310034020,
       "before": "00008040",
       "after": "00000040",
       "entry": "data-common/repel.entities",
@@ -12894,7 +13121,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 308581188,
+      "offset": 312808809,
       "before": "0c133942",
       "after": "0c13b941",
       "entry": "data-common/ride_together.entities",
@@ -12902,7 +13129,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 308582531,
+      "offset": 312810152,
       "before": "00000043",
       "after": "00008042",
       "entry": "data-common/ride_together.entities",
@@ -12910,7 +13137,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 308938327,
+      "offset": 313165960,
       "before": "0000e040",
       "after": "00006040",
       "entry": "data-common/river_dictionary_alt_up.entities",
@@ -12918,7 +13145,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 308939639,
+      "offset": 313167272,
       "before": "0000e040",
       "after": "00006040",
       "entry": "data-common/river_dictionary_alt_up.entities",
@@ -12926,7 +13153,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 309891217,
+      "offset": 314118850,
       "before": "0000e040",
       "after": "00006040",
       "entry": "data-common/river_dictionary_alt_up.entities",
@@ -12934,7 +13161,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 309892529,
+      "offset": 314120162,
       "before": "0000e040",
       "after": "00006040",
       "entry": "data-common/river_dictionary_alt_up.entities",
@@ -12942,7 +13169,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 309893841,
+      "offset": 314121474,
       "before": "0000e040",
       "after": "00006040",
       "entry": "data-common/river_dictionary_alt_up.entities",
@@ -12950,7 +13177,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 309895153,
+      "offset": 314122786,
       "before": "0000e040",
       "after": "00006040",
       "entry": "data-common/river_dictionary_alt_up.entities",
@@ -12958,7 +13185,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 309896465,
+      "offset": 314124098,
       "before": "0000e040",
       "after": "00006040",
       "entry": "data-common/river_dictionary_alt_up.entities",
@@ -12966,7 +13193,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 309897777,
+      "offset": 314125410,
       "before": "0000e040",
       "after": "00006040",
       "entry": "data-common/river_dictionary_alt_up.entities",
@@ -12974,7 +13201,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 309899089,
+      "offset": 314126722,
       "before": "0000e040",
       "after": "00006040",
       "entry": "data-common/river_dictionary_alt_up.entities",
@@ -12982,7 +13209,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 309900401,
+      "offset": 314128034,
       "before": "0000e040",
       "after": "00006040",
       "entry": "data-common/river_dictionary_alt_up.entities",
@@ -12990,7 +13217,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 314943859,
+      "offset": 319171612,
       "before": "00004040",
       "after": "0000c03f",
       "entry": "data-common/rowboat.entities",
@@ -12998,7 +13225,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 314945398,
+      "offset": 319173151,
       "before": "00004040",
       "after": "0000c03f",
       "entry": "data-common/rowboat.entities",
@@ -13006,7 +13233,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 314946671,
+      "offset": 319174424,
       "before": "00000040",
       "after": "0000803f",
       "entry": "data-common/rowboat.entities",
@@ -13014,7 +13241,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 314947947,
+      "offset": 319175700,
       "before": "00000040",
       "after": "0000803f",
       "entry": "data-common/rowboat.entities",
@@ -13022,7 +13249,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 314949223,
+      "offset": 319176976,
       "before": "00000040",
       "after": "0000803f",
       "entry": "data-common/rowboat.entities",
@@ -13030,7 +13257,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 315435929,
+      "offset": 319663694,
       "before": "00004040",
       "after": "0000c03f",
       "entry": "data-common/rowboat_wizard_v2.entities",
@@ -13038,7 +13265,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 315437213,
+      "offset": 319664978,
       "before": "00004040",
       "after": "0000c03f",
       "entry": "data-common/rowboat_wizard_v2.entities",
@@ -13046,7 +13273,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 315438497,
+      "offset": 319666262,
       "before": "00004040",
       "after": "0000c03f",
       "entry": "data-common/rowboat_wizard_v2.entities",
@@ -13054,7 +13281,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 315439781,
+      "offset": 319667546,
       "before": "00004040",
       "after": "0000c03f",
       "entry": "data-common/rowboat_wizard_v2.entities",
@@ -13062,7 +13289,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 315441065,
+      "offset": 319668830,
       "before": "00004040",
       "after": "0000c03f",
       "entry": "data-common/rowboat_wizard_v2.entities",
@@ -13070,7 +13297,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 321285216,
+      "offset": 325513277,
       "before": "00000041",
       "after": "00008040",
       "entry": "data-common/shunt2_alt.entities",
@@ -13078,7 +13305,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 321286623,
+      "offset": 325514684,
       "before": "00004040",
       "after": "0000c03f",
       "entry": "data-common/shunt2_alt.entities",
@@ -13086,7 +13313,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 321288017,
+      "offset": 325516078,
       "before": "00004040",
       "after": "0000c03f",
       "entry": "data-common/shunt2_alt.entities",
@@ -13094,7 +13321,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 322721077,
+      "offset": 326949186,
       "before": "00008041",
       "after": "00000041",
       "entry": "data-common/side_sub_v2.entities",
@@ -13102,7 +13329,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 325986622,
+      "offset": 330214820,
       "before": "00000041",
       "after": "00008040",
       "entry": "data-common/sister_staircase_harder.entities",
@@ -13110,7 +13337,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 325987900,
+      "offset": 330216098,
       "before": "00000041",
       "after": "00008040",
       "entry": "data-common/sister_staircase_harder.entities",
@@ -13118,7 +13345,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 325989883,
+      "offset": 330218081,
       "before": "00000041",
       "after": "00008040",
       "entry": "data-common/sister_staircase_harder.entities",
@@ -13126,7 +13353,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 325991171,
+      "offset": 330219369,
       "before": "00000041",
       "after": "00008040",
       "entry": "data-common/sister_staircase_harder.entities",
@@ -13134,7 +13361,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 327553576,
+      "offset": 331781834,
       "before": "0000c042",
       "after": "00004042",
       "entry": "data-common/skip_purple_drop_alt.entities",
@@ -13142,7 +13369,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 327554923,
+      "offset": 331783181,
       "before": "0000c042",
       "after": "00004042",
       "entry": "data-common/skip_purple_drop_alt.entities",
@@ -13150,7 +13377,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 327850583,
+      "offset": 332078841,
       "before": "0000e040",
       "after": "00006040",
       "entry": "data-common/skip_stack_1.entities",
@@ -13158,7 +13385,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 327851917,
+      "offset": 332080175,
       "before": "0000e040",
       "after": "00006040",
       "entry": "data-common/skip_stack_1.entities",
@@ -13166,7 +13393,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 341066638,
+      "offset": 345327788,
       "before": "00000042",
       "after": "00008041",
       "entry": "data-common/slot_machine_v2.entities",
@@ -13174,7 +13401,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 341071401,
+      "offset": 345332551,
       "before": "00000042",
       "after": "00000000",
       "entry": "data-common/slot_machine_v2.entities",
@@ -13182,7 +13409,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 341072746,
+      "offset": 345333896,
       "before": "00000042",
       "after": "00000000",
       "entry": "data-common/slot_machine_v2.entities",
@@ -13190,7 +13417,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 341074091,
+      "offset": 345335241,
       "before": "00000042",
       "after": "00000000",
       "entry": "data-common/slot_machine_v2.entities",
@@ -13198,7 +13425,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 342961541,
+      "offset": 347222727,
       "before": "0000c042",
       "after": "00004042",
       "entry": "data-common/smash_midskip_simpler4.entities",
@@ -13206,7 +13433,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 346939012,
+      "offset": 351200290,
       "before": "00008040",
       "after": "00000040",
       "entry": "data-common/sprint_skip0.entities",
@@ -13214,7 +13441,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 348094729,
+      "offset": 352346803,
       "before": "0000c842",
       "after": "00004842",
       "entry": "data-common/stasis_v2.entities",
@@ -13222,7 +13449,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 350266610,
+      "offset": 354497338,
       "before": "00000042",
       "after": "00008041",
       "entry": "data-common/stones_not_crystals.entities",
@@ -13230,7 +13457,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 350267645,
+      "offset": 354498373,
       "before": "0000c041",
       "after": "00004041",
       "entry": "data-common/stones_not_crystals.entities",
@@ -13238,7 +13465,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 350268680,
+      "offset": 354499408,
       "before": "00008041",
       "after": "00000041",
       "entry": "data-common/stones_not_crystals.entities",
@@ -13246,7 +13473,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 350862162,
+      "offset": 355092963,
       "before": "0000c041",
       "after": "00004041",
       "entry": "data-common/strategic_stack.entities",
@@ -13254,7 +13481,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 352404374,
+      "offset": 356635211,
       "before": "0000e040",
       "after": "00006040",
       "entry": "data-common/sunk_cost_2_v3.entities",
@@ -13262,7 +13489,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 352405730,
+      "offset": 356636567,
       "before": "0000e040",
       "after": "00006040",
       "entry": "data-common/sunk_cost_2_v3.entities",
@@ -13270,7 +13497,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 352407086,
+      "offset": 356637923,
       "before": "0000e040",
       "after": "00006040",
       "entry": "data-common/sunk_cost_2_v3.entities",
@@ -13278,7 +13505,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 352408442,
+      "offset": 356639279,
       "before": "0000e040",
       "after": "00006040",
       "entry": "data-common/sunk_cost_2_v3.entities",
@@ -13286,7 +13513,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 352878236,
+      "offset": 357109097,
       "before": "00000042",
       "after": "00008041",
       "entry": "data-common/surrounded.entities",
@@ -13294,7 +13521,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 352879504,
+      "offset": 357110365,
       "before": "00008041",
       "after": "00000041",
       "entry": "data-common/surrounded.entities",
@@ -13302,7 +13529,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 352880794,
+      "offset": 357111655,
       "before": "00000042",
       "after": "00008041",
       "entry": "data-common/surrounded.entities",
@@ -13310,7 +13537,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 355474343,
+      "offset": 359705252,
       "before": "00008041",
       "after": "00000041",
       "entry": "data-common/synchronized_swimmers.entities",
@@ -13318,7 +13545,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 355631271,
+      "offset": 359862180,
       "before": "00000042",
       "after": "00008041",
       "entry": "data-common/synchronized_swimmers.entities",
@@ -13326,7 +13553,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 355632695,
+      "offset": 359863604,
       "before": "00004042",
       "after": "0000c041",
       "entry": "data-common/synchronized_swimmers.entities",
@@ -13334,7 +13561,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 355839958,
+      "offset": 360070891,
       "before": "0000a041",
       "after": "00002041",
       "entry": "data-common/tall_stack.entities",
@@ -13342,7 +13569,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 355841275,
+      "offset": 360072208,
       "before": "0000a041",
       "after": "00002041",
       "entry": "data-common/tall_stack.entities",
@@ -13350,7 +13577,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 355842592,
+      "offset": 360073525,
       "before": "0000a041",
       "after": "00002041",
       "entry": "data-common/tall_stack.entities",
@@ -13358,7 +13585,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 356073386,
+      "offset": 360304331,
       "before": "0000a041",
       "after": "00002041",
       "entry": "data-common/tandem.entities",
@@ -13366,7 +13593,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 356074746,
+      "offset": 360305691,
       "before": "0000a041",
       "after": "00002041",
       "entry": "data-common/tandem.entities",
@@ -13374,7 +13601,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 356076380,
+      "offset": 360307325,
       "before": "00002041",
       "after": "0000a040",
       "entry": "data-common/tandem.entities",
@@ -13382,7 +13609,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 356212715,
+      "offset": 360443660,
       "before": "00002041",
       "after": "0000a040",
       "entry": "data-common/tandem.entities",
@@ -13390,7 +13617,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 356582717,
+      "offset": 360813662,
       "before": "0000c041",
       "after": "00004041",
       "entry": "data-common/team_building_exercise.entities",
@@ -13398,7 +13625,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 357883373,
+      "offset": 362114366,
       "before": "00008041",
       "after": "00000041",
       "entry": "data-common/the_sky_is_falling_v2.entities",
@@ -13406,7 +13633,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 358816892,
+      "offset": 363047909,
       "before": "0000e040",
       "after": "00006040",
       "entry": "data-common/the_waterfall_v4.entities",
@@ -13414,7 +13641,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 368337973,
+      "offset": 372574085,
       "before": "0000c041",
       "after": "00004041",
       "entry": "data-common/to_kill_a_goblin.entities",
@@ -13422,7 +13649,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 368386593,
+      "offset": 372622705,
       "before": "0000a041",
       "after": "00002041",
       "entry": "data-common/to_kill_a_goblin.entities",
@@ -13430,7 +13657,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 368404364,
+      "offset": 372640476,
       "before": "0000a041",
       "after": "00002041",
       "entry": "data-common/to_kill_a_goblin.entities",
@@ -13438,7 +13665,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 368521193,
+      "offset": 372757305,
       "before": "00000041",
       "after": "00008040",
       "entry": "data-common/to_kill_a_goblin.entities",
@@ -13446,7 +13673,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 368547007,
+      "offset": 372783119,
       "before": "0000c041",
       "after": "00004041",
       "entry": "data-common/to_kill_a_goblin.entities",
@@ -13454,7 +13681,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 368743872,
+      "offset": 372979984,
       "before": "00000041",
       "after": "00008040",
       "entry": "data-common/to_kill_a_goblin.entities",
@@ -13462,7 +13689,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 370359475,
+      "offset": 374588018,
       "before": "00008041",
       "after": "00000041",
       "entry": "data-common/torcher.entities",
@@ -13470,7 +13697,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 370515827,
+      "offset": 374744370,
       "before": "00008041",
       "after": "00000041",
       "entry": "data-common/torcoban_2.entities",
@@ -13478,7 +13705,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 372063989,
+      "offset": 376292800,
       "before": "0000c041",
       "after": "00004041",
       "entry": "data-common/trick_kills.entities",
@@ -13486,7 +13713,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 372292693,
+      "offset": 376521553,
       "before": "00004042",
       "after": "0000c041",
       "entry": "data-common/trick_shot.entities",
@@ -13494,7 +13721,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 372294106,
+      "offset": 376522966,
       "before": "0000a841",
       "after": "00000000",
       "entry": "data-common/trick_shot.entities",
@@ -13502,7 +13729,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 372296576,
+      "offset": 376525436,
       "before": "0000a841",
       "after": "00000000",
       "entry": "data-common/trick_shot.entities",
@@ -13510,7 +13737,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 372299046,
+      "offset": 376527906,
       "before": "0000a841",
       "after": "00000000",
       "entry": "data-common/trick_shot.entities",
@@ -13518,7 +13745,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 372301516,
+      "offset": 376530376,
       "before": "0000a841",
       "after": "00000000",
       "entry": "data-common/trick_shot.entities",
@@ -13526,7 +13753,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 372303986,
+      "offset": 376532846,
       "before": "0000a841",
       "after": "00000000",
       "entry": "data-common/trick_shot.entities",
@@ -13534,7 +13761,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 372306456,
+      "offset": 376535316,
       "before": "0000a841",
       "after": "00000000",
       "entry": "data-common/trick_shot.entities",
@@ -13542,7 +13769,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 372307771,
+      "offset": 376536631,
       "before": "0000a841",
       "after": "00000000",
       "entry": "data-common/trick_shot.entities",
@@ -13550,7 +13777,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 372313019,
+      "offset": 376541879,
       "before": "0000a841",
       "after": "00000000",
       "entry": "data-common/trick_shot.entities",
@@ -13558,7 +13785,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 372315489,
+      "offset": 376544349,
       "before": "0000a841",
       "after": "00000000",
       "entry": "data-common/trick_shot.entities",
@@ -13566,7 +13793,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 372317959,
+      "offset": 376546819,
       "before": "0000a841",
       "after": "00000000",
       "entry": "data-common/trick_shot.entities",
@@ -13574,7 +13801,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 372515010,
+      "offset": 376743882,
       "before": "0000c042",
       "after": "00004042",
       "entry": "data-common/tricky_endpoint.entities",
@@ -13582,7 +13809,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 373086651,
+      "offset": 377315535,
       "before": "00008041",
       "after": "00000041",
       "entry": "data-common/tricky_swappers_v3.entities",
@@ -13590,7 +13817,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 373087837,
+      "offset": 377316721,
       "before": "00000041",
       "after": "00008040",
       "entry": "data-common/tricky_swappers_v3.entities",
@@ -13598,7 +13825,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 373089220,
+      "offset": 377318104,
       "before": "00000041",
       "after": "00008040",
       "entry": "data-common/tricky_swappers_v3.entities",
@@ -13606,7 +13833,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 373090603,
+      "offset": 377319487,
       "before": "00000041",
       "after": "00008040",
       "entry": "data-common/tricky_swappers_v3.entities",
@@ -13614,7 +13841,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 373147297,
+      "offset": 377376218,
       "before": "0000c041",
       "after": "00004041",
       "entry": "data-common/triple_gate.entities",
@@ -13622,7 +13849,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 373822111,
+      "offset": 378051068,
       "before": "00000043",
       "after": "00008042",
       "entry": "data-common/tug_boat.entities",
@@ -13630,7 +13857,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 374803316,
+      "offset": 379032297,
       "before": "00000041",
       "after": "00008040",
       "entry": "data-common/two_dragon_rooms.entities",
@@ -13638,7 +13865,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 374939755,
+      "offset": 379168748,
       "before": "00008041",
       "after": "00000041",
       "entry": "data-common/two_for_one.entities",
@@ -13646,7 +13873,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 375739405,
+      "offset": 379968410,
       "before": "00000043",
       "after": "00008042",
       "entry": "data-common/two_step.entities",
@@ -13654,7 +13881,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 376360809,
+      "offset": 380589838,
       "before": "00000043",
       "after": "00008042",
       "entry": "data-common/unblock_block_alt.entities",
@@ -13662,7 +13889,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 377531128,
+      "offset": 381760205,
       "before": "00004042",
       "after": "0000c041",
       "entry": "data-common/useful_stone.entities",
@@ -13670,7 +13897,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 377700940,
+      "offset": 381930017,
       "before": "0000a841",
       "after": "00000000",
       "entry": "data-common/useful_stone.entities",
@@ -13678,7 +13905,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 377703421,
+      "offset": 381932498,
       "before": "0000a841",
       "after": "00000000",
       "entry": "data-common/useful_stone.entities",
@@ -13686,7 +13913,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 377705902,
+      "offset": 381934979,
       "before": "0000a841",
       "after": "00000000",
       "entry": "data-common/useful_stone.entities",
@@ -13694,7 +13921,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 377708383,
+      "offset": 381937460,
       "before": "0000a841",
       "after": "00000000",
       "entry": "data-common/useful_stone.entities",
@@ -13702,7 +13929,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 377710864,
+      "offset": 381939941,
       "before": "0000a841",
       "after": "00000000",
       "entry": "data-common/useful_stone.entities",
@@ -13710,7 +13937,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 377714245,
+      "offset": 381943322,
       "before": "0000a841",
       "after": "00000000",
       "entry": "data-common/useful_stone.entities",
@@ -13718,7 +13945,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 378723217,
+      "offset": 382952330,
       "before": "0000a041",
       "after": "00002041",
       "entry": "data-common/vertical_unclone_3.entities",
@@ -13726,7 +13953,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 380603331,
+      "offset": 384834455,
       "before": "00000041",
       "after": "00008040",
       "entry": "data-common/walk_the_plank.entities",
@@ -13734,7 +13961,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 380604632,
+      "offset": 384835756,
       "before": "00000041",
       "after": "00008040",
       "entry": "data-common/walk_the_plank.entities",
@@ -13742,7 +13969,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 385186114,
+      "offset": 389409956,
       "before": "00000042",
       "after": "00000000",
       "entry": "data-common/wizard_jailbreak_v2.entities",
@@ -13750,7 +13977,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 385198935,
+      "offset": 389422777,
       "before": "00000042",
       "after": "00000000",
       "entry": "data-common/wizard_jailbreak_v2.entities",
@@ -13758,7 +13985,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 386439620,
+      "offset": 390663946,
       "before": "0000c042",
       "after": "00004042",
       "entry": "data-common/wizard_with_a_capital_w.entities",
@@ -13766,7 +13993,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 386444315,
+      "offset": 390668641,
       "before": "00008040",
       "after": "00000040",
       "entry": "data-common/wizard_with_a_capital_w.entities",
@@ -13774,7 +14001,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 386445099,
+      "offset": 390669425,
       "before": "00008040",
       "after": "00000040",
       "entry": "data-common/wizard_with_a_capital_w.entities",
@@ -13782,7 +14009,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 386445883,
+      "offset": 390670209,
       "before": "00008040",
       "after": "00000040",
       "entry": "data-common/wizard_with_a_capital_w.entities",
@@ -13790,7 +14017,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 386446667,
+      "offset": 390670993,
       "before": "00008040",
       "after": "00000040",
       "entry": "data-common/wizard_with_a_capital_w.entities",
@@ -13798,7 +14025,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 386675418,
+      "offset": 390899744,
       "before": "00004040",
       "after": "0000c03f",
       "entry": "data-common/wizard_with_a_capital_w_2_v2.entities",
@@ -13806,7 +14033,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 386676395,
+      "offset": 390900721,
       "before": "00004040",
       "after": "0000c03f",
       "entry": "data-common/wizard_with_a_capital_w_2_v2.entities",
@@ -13814,7 +14041,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 386677244,
+      "offset": 390901570,
       "before": "00000043",
       "after": "00008042",
       "entry": "data-common/wizard_with_a_capital_w_2_v2.entities",
@@ -13822,7 +14049,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 386681983,
+      "offset": 390906309,
       "before": "00004040",
       "after": "0000c03f",
       "entry": "data-common/wizard_with_a_capital_w_2_v2.entities",
@@ -13830,7 +14057,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 386682767,
+      "offset": 390907093,
       "before": "00004040",
       "after": "0000c03f",
       "entry": "data-common/wizard_with_a_capital_w_2_v2.entities",
@@ -13838,7 +14065,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 386692975,
+      "offset": 390917301,
       "before": "00000040",
       "after": "0000803f",
       "entry": "data-common/wizard_with_a_capital_w_2_v2.entities",
@@ -13846,7 +14073,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 387755634,
+      "offset": 391979984,
       "before": "0000a041",
       "after": "00002041",
       "entry": "data-common/wolf_boat_carry.entities",
@@ -13854,7 +14081,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 392471497,
+      "offset": 396701023,
       "before": "0000a040",
       "after": "00002040",
       "entry": "data-common/zachtronics.entities",
@@ -13862,7 +14089,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 392494171,
+      "offset": 396723697,
       "before": "00002041",
       "after": "0000a040",
       "entry": "data-common/zachtronics.entities",
@@ -13870,7 +14097,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 392874768,
+      "offset": 397104294,
       "before": "00002041",
       "after": "0000a040",
       "entry": "data-common/zachtronics.entities",
@@ -13878,7 +14105,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 392877084,
+      "offset": 397106610,
       "before": "0000a040",
       "after": "00002040",
       "entry": "data-common/zachtronics.entities",
@@ -13886,7 +14113,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 393826707,
+      "offset": 398056233,
       "before": "0000a040",
       "after": "00002040",
       "entry": "data-common/zachtronics_or.entities",
@@ -13894,7 +14121,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 393828075,
+      "offset": 398057601,
       "before": "00002041",
       "after": "0000a040",
       "entry": "data-common/zachtronics_or.entities",
@@ -13902,7 +14129,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 393972297,
+      "offset": 398201823,
       "before": "00002041",
       "after": "0000a040",
       "entry": "data-common/zachtronics_or.entities",
@@ -13910,7 +14137,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 394004407,
+      "offset": 398233933,
       "before": "0000a040",
       "after": "00002040",
       "entry": "data-common/zachtronics_or.entities",
@@ -13918,7 +14145,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 394745494,
+      "offset": 398975020,
       "before": "0000a040",
       "after": "00002040",
       "entry": "data-common/zachtronics_xor.entities",
@@ -13926,7 +14153,7 @@
       "field": "particles_per_second"
     },
     {
-      "offset": 394746862,
+      "offset": 398976388,
       "before": "00002041",
       "after": "0000a040",
       "entry": "data-common/zachtronics_xor.entities",
@@ -13934,5 +14161,5 @@
       "field": "particles_per_second"
     }
   ],
-  "validation": "资源结构与隔离安装卸载通过；实机视觉及帧率未验证"
+  "validation": "结构与安装卸载待验证；实机视觉及帧率未验证"
 }

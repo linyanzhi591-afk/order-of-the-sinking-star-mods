@@ -1,54 +1,54 @@
 {
-  "version": "0.1.9-test",
-  "build_id": 26006400,
+  "version": "0.2.0-test",
+  "build_id": 26466613,
   "validation": "windows-image-loader-native-callback-equivalence-machine-code-and-installation; game-visual-validation-pending",
-  "original_sha256": "0ae10a513dae25286fe93d0db4fa8a2df9a473bc07e1734e12bc1ad30166db1c",
-  "toggle_run_sha256": "bda4419d1f7e7a79f9aaa3e069ae32fe3e19a827afd8bfb3e21cbab534c60505",
-  "local_only_sha256": "d52ed111a966c78b106ee85825eb8a94cdbcd158c5cde2387bc27ce03d9c8697",
-  "combined_sha256": "49840668932e74f8549cd47fa0d70bbed2cb61e4cf03ff86aeca4926d104503f",
-  "payload_sha256": "d45eba9edd894df84e573b59f5ed228b8186f03086503daf2bef76e9f81e64c4",
+  "original_sha256": "978b302fd0952e4ea8d869553aec875d9c635278a7d0f8cdb752f5a797a370aa",
+  "toggle_run_sha256": "57537f8c57a5de22d6b684e6efc8ba7d0b0fab5b746306dd84d88c8e9d435e0c",
+  "local_only_sha256": "0406601b05a3ca86d597ba944f279a6dfab294ab741250b4729cdbd26c188208",
+  "combined_sha256": "20e0fc0f250d1bbd36f2a59a208e985f86217c6ccffcf65aeb838956c01c3d39",
+  "payload_sha256": "97afb5f9cd39f616e37ba6b5a7d9e079168bc31bacf6eb6b33c9fbb21ae4ba9e",
   "legacy_payload_sha256": "d18571355195603fd8280faaf859fab6dc963b088159bcfdd975864c5ab44328",
   "patches": [
     {
-      "rva": "0x23a820",
-      "file_offset": "0x239c20",
+      "rva": "0x248800",
+      "file_offset": "0x247c00",
       "original_bytes": "415741564154",
-      "patched_bytes": "e9db17f00090"
+      "patched_bytes": "e9fbe7ef0090"
     },
     {
-      "rva": "0x25d7c0",
-      "file_offset": "0x25cbc0",
+      "rva": "0x2657c0",
+      "file_offset": "0x264bc0",
       "original_bytes": "415741564155",
-      "patched_bytes": "e96ce8ed0090"
+      "patched_bytes": "e96c18ee0090"
     },
     {
-      "rva": "0x276b66",
-      "file_offset": "0x275f66",
-      "original_bytes": "4c8b742478",
-      "patched_bytes": "e94755ec00"
+      "rva": "0x27f7c6",
+      "file_offset": "0x27ebc6",
+      "original_bytes": "498b45004883c0fb",
+      "patched_bytes": "e9e778ec00909090"
     }
   ],
   "sections": [
     {
       "name": ".lvcode",
-      "rva": "0x113c000",
+      "rva": "0x1147000",
       "virtual_size": 8192,
       "raw_size": 2560,
-      "file_offset": 12327936
+      "file_offset": 12370944
     },
     {
       "name": ".lvdata",
-      "rva": "0x113e000",
+      "rva": "0x1149000",
       "virtual_size": 4096,
       "raw_size": 512,
-      "file_offset": 12330496
+      "file_offset": 12373504
     },
     {
       "name": ".lvconst",
-      "rva": "0x113f000",
+      "rva": "0x114a000",
       "virtual_size": 80,
       "raw_size": 512,
-      "file_offset": 12331008
+      "file_offset": 12374016
     }
   ],
   "legacy_v5_payload_sha256": "11c7e51852c5f0f5698818adf506c193b3a2f217c2f6e53fc1b07516022a793e",

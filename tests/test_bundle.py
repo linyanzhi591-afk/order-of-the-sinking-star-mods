@@ -155,6 +155,9 @@ class BundleTests(unittest.TestCase):
         self.assertEqual(b.current_hashes(self.game), self.expected)
 
     def test_05_running_and_query_failure(self):
+        absent = subprocess.CompletedProcess([], 1, b'INFO: No tasks are running', b'')
+        with patch.object(b.subprocess, 'run', return_value=absent):
+            self.assertFalse(b.game_running())
         self.running_mock.return_value = True
         with self.assertRaises(b.BundleError):
             self.call('install')
@@ -171,8 +174,9 @@ class BundleTests(unittest.TestCase):
             self.call('install')
         self.assertEqual(target.read_bytes(),self.pristine['exe']+b'unknown')
         self.write_game({'exe':self.pristine['exe'],'materials':self.final['materials']})
-        with self.assertRaises(b.BundleError):
-            self.call('install')
+        output, states = b.build_plan(b.read_current(self.game))
+        self.assertFalse(states['character-highlight'])
+        self.assertEqual({k:b.sha(v) for k,v in output.items()}, self.expected)
         self.assertEqual((self.game/b.TARGETS['materials']).read_bytes(),self.final['materials'])
 
     def test_07_custom_keys_and_grid_rejected(self):

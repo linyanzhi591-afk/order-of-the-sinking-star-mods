@@ -17,10 +17,17 @@ MARKER = b'WORLDSTEP_V3\0'
 LEGACY_MARKER = b'WORLDSTEP_V1\0'
 REPEAT_MARKER = b'WORLDSTEP_V2\0'
 LEGACY_PAYLOAD_SHA = '9be7e35f37c0c8263544d3b9ed95e72fa55396dfb98533aa0de9b7770fe763e5'
-PAYLOAD_SHA = 'acaebaabf05e2390ccb3544d5437d15726e7f94f292b7723360321f415d87359'
-BASE_HASHES = {'d802098b7cb85eadfc733b88d1554042fad950c572e916febea3f669a474a549': 'Build 26249670 已核验组合', 'b838fda62e2bf88ff3c61c04db4540613d461554dc3ac1afd78f99e5f656e661': 'Build 26249670 已核验组合', 'e6c958d7451e4c70037f0fc3e899e385cd70af13a1a7a9797c4d663ea257e836': 'Build 26249670 已核验组合'}
-HOOKS = {0x2625c2: ('world_delta_hook', bytes.fromhex('f30f1105a60a5a00')),
-         0x2640ad: ('world_gate_hook', bytes.fromhex('0f837b020000'))}
+PAYLOAD_SHA = '6c80c0848bb21fa7b2467e5546b868794675d2cf5a85647195c8cead62bb93c5'
+BASE_HASHES = {'978b302fd0952e4ea8d869553aec875d9c635278a7d0f8cdb752f5a797a370aa': 'Build 26466613 原版',
+               '57537f8c57a5de22d6b684e6efc8ba7d0b0fab5b746306dd84d88c8e9d435e0c': 'Build 26466613 奔跑版',
+               '0406601b05a3ca86d597ba944f279a6dfab294ab741250b4729cdbd26c188208': 'Build 26466613 镜头版',
+               '20e0fc0f250d1bbd36f2a59a208e985f86217c6ccffcf65aeb838956c01c3d39': 'Build 26466613 奔跑镜头版',
+               'f6c4e4133feed452b6a0f1cf7baf833adafe7dff223fc5b55ea40ee4e94afaa0': 'Build 26466613 描边版',
+               'a3b79111edc083e0e86709e503bee136010056b874c22752acb7e63ff32e3034': 'Build 26466613 奔跑描边版',
+               '2133383b49b9187bf8db61a0abf88853a15dc8a933092787c4b60f50fb9c0bda': 'Build 26466613 镜头描边版',
+               '8057af6d775bc0a49f9048099b488654bb146e2a63796827012dcf4a9c495216': 'Build 26466613 奔跑镜头描边版'}
+HOOKS = {0x26a5d2: ('world_delta_hook', bytes.fromhex('f30f11057e4a5a00')),
+         0x26c4a9: ('world_gate_hook', bytes.fromhex('0f837e020000'))}
 
 
 def sha(data):

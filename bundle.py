@@ -20,7 +20,7 @@ TARGETS = {'exe': 'sinking_star.exe', 'materials': 'data/materials.package',
            'outlines': 'data/mesh_outlines.mesh_outlines', 'levels': 'data/levels.package',
            'shaders': 'data/shaders.package'}
 ORDER = ['toggle-run', 'local-area-view', 'character-highlight', 'particle-reduction', 'world-step', 'water-surface-grid']
-VERSION = '1.1.1-test'
+VERSION = '1.2.0-test'
 MARGIN = 64 * 1024 * 1024
 
 
@@ -159,9 +159,11 @@ def water_logic():
 
 
 def game_running():
-    # 查询失败也会阻止写入；不启动、关闭或控制游戏。
+    # tasklist 在没有匹配进程时常返回 1；只有未知执行错误才停止。
     result = subprocess.run(['tasklist.exe', '/FI', 'IMAGENAME eq sinking_star.exe', '/FO', 'CSV', '/NH'],
-                            capture_output=True, check=True, timeout=30)
+                            capture_output=True, check=False, timeout=30)
+    if result.returncode not in (0, 1):
+        raise BundleError(f'无法查询游戏进程，拒绝写入 / Game process query failed: {result.returncode}')
     return b'"sinking_star.exe"' in result.stdout.lower()
 
 
@@ -251,8 +253,8 @@ def build_plan(current):
     for key in ('materials', 'outlines'):
         originals[key], enabled = original_highlight_resource(key, current[key], high)
         outline_states.append(enabled)
-    if outline_states != [highlight_key is not None]*2:
-        raise BundleError('描边程序与资源状态不一致；请先用原安装器修复 / Inconsistent highlight executable/resources; repair with its original installer first')
+    # 游戏更新可能只替换主程序和材质包，留下已识别的旧描边网格。
+    # 两项资源都经过精确正反变换校验，因此可统一重建为同一种状态。
     particle_manifest = particle.load_manifest()
     levels_hash = sha(current['levels'])
     if levels_hash not in (particle_manifest['original_sha256'], particle_manifest['patched_sha256']):
@@ -269,7 +271,7 @@ def build_plan(current):
         raise BundleError('世界单步输出不能精确撤销 / World-step output cannot be reversed exactly')
     water_output, _ = water.plan(output['exe'], shader_base)
     output.update(water_output)
-    return output, dict(zip(ORDER, [run_enabled, camera_version == 9, highlight_key is not None, particle_enabled, world_keys is not None, water_enabled]))
+    return output, dict(zip(ORDER, [run_enabled, camera_version == 9, all(outline_states), particle_enabled, world_keys is not None, water_enabled]))
 
 
 def validate_image(data):

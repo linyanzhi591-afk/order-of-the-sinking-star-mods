@@ -12,9 +12,9 @@
 
 ## 说明 / Description
 
-适用游戏：**Order of the Sinking Star**，Steam Build **26006400**。发行版本：**0.1.3-test**。
+适用游戏：**Order of the Sinking Star**，Steam Build **26466613**。发行版本：**0.1.4-test**。
 
-Target: **Order of the Sinking Star**, Steam Build **26006400**. Release version: **0.1.3-test**.
+Target: **Order of the Sinking Star**, Steam Build **26466613**. Release version: **0.1.4-test**.
 
 N 暂停／恢复世界；M 立即推进一次 33 毫秒原生逻辑更新。按住 M 满 99 毫秒后开始连发，之后约每 33 毫秒一步；松开保持暂停。在正常运行时按 M 也会进入单步暂停。N 长按不重复，N/M 同时按下优先单步；失焦不响应，切回仍按住的键需松开重按。
 

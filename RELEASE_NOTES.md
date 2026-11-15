@@ -1,8 +1,8 @@
-# 六 mod 合集 v1.1.1-test / Six-mod bundle
+# 六 mod 合集 v1.2.0-test / Six-mod bundle
 
-本版适配 **Steam Build 26249670**。六项功能和默认按键保持不变：Shift/RB 奔跑切换、Q 俯视、P 彩色描边、粒子减量、N/M 世界暂停与单步、O 水面网格。
+本版适配 **Steam Build 26466613**。六项功能和默认按键保持不变：Shift/RB 奔跑切换、Q 俯视、P 彩色描边、粒子减量、N/M 世界暂停与单步、O 水面网格。
 
-This release targets **Steam Build 26249670**. Features and default controls are unchanged: Shift/RB toggle run, Q camera, P class highlights, particle reduction, N/M world pause/step, and O water grid.
+This release targets **Steam Build 26466613**. Features and default controls are unchanged: Shift/RB toggle run, Q camera, P class highlights, particle reduction, N/M world pause/step, and O water grid.
 
 新版游戏改变了主程序、材质包、关卡包及全部 32 个目标水面着色器。相应钩子、原生载荷、粒子清单和着色器差量均已重建；水面着色器重新签名并通过 `dxv`，同时验证原有顶点、根签名、alpha、深度和非水面条目保持不变。
 
@@ -16,6 +16,6 @@ The installer still backs up all five targets and commits them as one recoverabl
 
 Users of older bundles must first run `recover.cmd` when needed and `uninstall.cmd` from the old folder, then extract this release into a new folder. Do not mix old `.bundle-state` data.
 
-离线与隔离验证已通过；Build 26249670 尚未进行实机画面和完整关卡验收，因此保留 `test` 标记。
+离线与隔离验证已通过，并已安装到实际游戏目录后完成完整哈希核对；Build 26466613 尚未进行实机画面和完整关卡验收，因此保留 `test` 标记。
 
-Offline and isolated validation passed. Build 26249670 has not yet received gameplay visual or full-level acceptance, so the `test` label remains.
+Offline and isolated validation passed, and the installed real-game files were fully hash-verified. Build 26466613 has not yet received gameplay visual or full-level acceptance, so the `test` label remains.

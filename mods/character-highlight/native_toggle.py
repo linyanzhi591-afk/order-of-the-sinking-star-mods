@@ -6,11 +6,11 @@ import struct
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent
-HOOK = 0x3c96a9
+HOOK = 0x3d3563
 BEFORE = bytes.fromhex('ba0d000000')
 MARKER = b'CHTOGGLE_V1\0'
 # 完整基础 exe 校验：原版、奔跑版、俯视 v0.1.5 单独版和合并版。
-BASE_HASHES = {'fb4699c1753564533b86f5f5ace7ad7a22fb233d065131bb9fef483b886abecf', 'd802098b7cb85eadfc733b88d1554042fad950c572e916febea3f669a474a549', 'ca8235abc33e9f4a593ab14acd0d17842a5de8460f0d90ae25ca10b225899f9c', 'b838fda62e2bf88ff3c61c04db4540613d461554dc3ac1afd78f99e5f656e661'}
+BASE_HASHES = {'978b302fd0952e4ea8d869553aec875d9c635278a7d0f8cdb752f5a797a370aa', '57537f8c57a5de22d6b684e6efc8ba7d0b0fab5b746306dd84d88c8e9d435e0c', '0406601b05a3ca86d597ba944f279a6dfab294ab741250b4729cdbd26c188208', '20e0fc0f250d1bbd36f2a59a208e985f86217c6ccffcf65aeb838956c01c3d39'}
 
 
 
@@ -82,4 +82,4 @@ def split(data):
     return base,meta['key']
 
 
-PAYLOAD_SHA = '86cbfd8bfc49a35064ac07c04f2013f327bbd464ba63cce1a5597b8298fe4165'
+PAYLOAD_SHA = 'f456115febc931ae66b84e3391ce6f5d7c02c48d78121c47c0c4d9abaad40374'

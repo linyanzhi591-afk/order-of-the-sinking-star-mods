@@ -12,7 +12,7 @@ import grid_native
 ROOT = Path(__file__).resolve().parent
 GAME = Path(r'D:\Program Files (x86)\Steam\steamapps\common\Order of the Sinking Star')
 FILES = {
-    'data/materials.package': 'c31d712f7ab747b5846192a4720f1a7a142d09cae4a92dae84c82677d783857c',
+    'data/materials.package': '3392d460cfb8b1d750e9841d201722c378a4e445dae6d91f23d86424c21e24f9',
     'data/mesh_outlines.mesh_outlines': '363fd47bb37fd9b98e77c8c7f81a1215285ca14964b197c1dc264896f1a38107',
 }
 COLORS = {

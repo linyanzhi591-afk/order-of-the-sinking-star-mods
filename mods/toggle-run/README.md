@@ -12,9 +12,9 @@
 
 ## 说明 / Description
 
-适用游戏：**Order of the Sinking Star**，Steam Build **26006400**。发行版本：**1.0.0**。
+适用游戏：**Order of the Sinking Star**，Steam Build **26466613**。发行版本：**1.0.0**。
 
-Target: **Order of the Sinking Star**, Steam Build **26006400**. Release version: **1.0.0**.
+Target: **Order of the Sinking Star**, Steam Build **26466613**. Release version: **1.0.0**.
 
 将原来的按住奔跑改为按一下开启、再按一下关闭。默认键盘 Shift、手柄 RB/R1，沿用游戏内的奔跑绑定。键盘和手柄共用状态；重启游戏不保留状态，切出再切回可能需要重新开启。游戏菜单原有“按住奔跑”文字不变。
 

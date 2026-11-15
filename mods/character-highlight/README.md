@@ -12,9 +12,9 @@
 
 ## 说明 / Description
 
-适用游戏：**Order of the Sinking Star**，Steam Build **26006400**。发行版本：**0.2.1**。
+适用游戏：**Order of the Sinking Star**，Steam Build **26466613**。发行版本：**0.2.2**。
 
-Target: **Order of the Sinking Star**, Steam Build **26006400**. Release version: **0.2.1**.
+Target: **Order of the Sinking Star**, Steam Build **26466613**. Release version: **0.2.2**.
 
 为六种职业添加彩色描边，默认开启，按 P 切换；关闭时恢复原版描边。战士深红、盗贼深绿、法师深蓝、牧师深黄、吟游诗人深紫、德鲁伊深青灰。覆盖 9 个已知职业模型，同职业实例共享颜色；保留深度遮挡，不增加透墙效果。加载界面没有描边绘制时不保证响应。
 

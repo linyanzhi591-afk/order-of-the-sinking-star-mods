@@ -47,7 +47,7 @@ def schema():
         else:
             fields.append((version, name, offset, kind))
 
-    for name, tp, offset, version in members(base+0x67fea0):
+    for name, tp, offset, version in members(base+0x68bb90):
         if name != 'entity':
             walk(name, tp, offset, version)
     return fields

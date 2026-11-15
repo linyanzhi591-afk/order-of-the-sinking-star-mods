@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "version": "1.1.1-test",
-  "steam_build": 26249670,
+  "version": "1.2.0-test",
+  "steam_build": 26466613,
   "mods": [
     {
       "id": "toggle-run",
@@ -11,33 +11,33 @@
     },
     {
       "id": "local-area-view",
-      "version": "0.1.9-test",
+      "version": "0.2.0-test",
       "repository": "https://github.com/linyanzhi591-afk/order-of-the-sinking-star-local-area-view",
-      "download": "https://github.com/linyanzhi591-afk/order-of-the-sinking-star-local-area-view/releases/tag/v0.1.9-test"
+      "download": "https://github.com/linyanzhi591-afk/order-of-the-sinking-star-local-area-view/releases/tag/v0.2.0-test"
     },
     {
       "id": "character-highlight",
-      "version": "0.2.1",
+      "version": "0.2.2",
       "repository": "https://github.com/linyanzhi591-afk/order-of-the-sinking-star-character-highlight",
-      "download": "https://github.com/linyanzhi591-afk/order-of-the-sinking-star-character-highlight/releases/tag/v0.2.1"
+      "download": "https://github.com/linyanzhi591-afk/order-of-the-sinking-star-character-highlight/releases/tag/v0.2.2"
     },
     {
       "id": "particle-reduction",
-      "version": "0.1.0-test",
+      "version": "0.1.1-test",
       "repository": "https://github.com/linyanzhi591-afk/order-of-the-sinking-star-particle-reduction",
-      "download": "https://github.com/linyanzhi591-afk/order-of-the-sinking-star-particle-reduction/releases/tag/v0.1.0-test"
+      "download": "https://github.com/linyanzhi591-afk/order-of-the-sinking-star-particle-reduction/releases/tag/v0.1.1-test"
     },
     {
       "id": "world-step",
-      "version": "0.1.3-test",
+      "version": "0.1.4-test",
       "repository": "https://github.com/linyanzhi591-afk/order-of-the-sinking-star-world-step",
-      "download": "https://github.com/linyanzhi591-afk/order-of-the-sinking-star-world-step/releases/tag/v0.1.3-test"
+      "download": "https://github.com/linyanzhi591-afk/order-of-the-sinking-star-world-step/releases/tag/v0.1.4-test"
     },
     {
       "id": "water-surface-grid",
-      "version": "0.1.0",
+      "version": "0.1.1-test",
       "repository": "https://github.com/linyanzhi591-afk/order-of-the-sinking-star-water-surface-grid",
-      "download": "https://github.com/linyanzhi591-afk/order-of-the-sinking-star-water-surface-grid/releases/tag/v0.1.0"
+      "download": "https://github.com/linyanzhi591-afk/order-of-the-sinking-star-water-surface-grid/releases/tag/v0.1.1-test"
     }
   ]
 }

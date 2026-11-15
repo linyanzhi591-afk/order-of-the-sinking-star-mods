@@ -1,11 +1,11 @@
 {
   "name": "六职业彩色描边",
-  "version": "0.2.1",
-  "steam_build": "26249670",
+  "version": "0.2.2",
+  "steam_build": "26466613",
   "files": {
     "data/materials.package": {
-      "original_sha256": "c31d712f7ab747b5846192a4720f1a7a142d09cae4a92dae84c82677d783857c",
-      "patched_sha256": "856bcf7033447f50354ce5fb61e3d8e83f36067ffbdbe09514902b42a156cbdb"
+      "original_sha256": "3392d460cfb8b1d750e9841d201722c378a4e445dae6d91f23d86424c21e24f9",
+      "patched_sha256": "d8b4b9068dbcc468bd3040a7c0b40cfadae2e74f43d7d46ae08547ae4b29875f"
     },
     "data/mesh_outlines.mesh_outlines": {
       "original_sha256": "363fd47bb37fd9b98e77c8c7f81a1215285ca14964b197c1dc264896f1a38107",
@@ -68,7 +68,7 @@
   ],
   "default_key": "P",
   "key_config": "toggle_config.json",
-  "native_hook_rva": "0x3ca94c",
-  "native_payload_sha256": "8c0ff416704cac90b055a26a83d506370a3d3a8c6548265ed0fa37fc95833a3e",
+  "native_hook_rva": "0x3d3563",
+  "native_payload_sha256": "f456115febc931ae66b84e3391ce6f5d7c02c48d78121c47c0c4d9abaad40374",
   "grid_payload_sha256": "1097bd0cd3ad749c7eebdae71727bc3c126ee9cf6475448ef3edbd69cc6257b5"
 }
