@@ -35,10 +35,10 @@ def build_native(base, temp):
     layout.write_text(f'SECTIONS {{ .text {rva:#x} : {{ *(.text*) *(.rdata*) }} '
                       f'.data {rva+0x2000:#x} : {{ *(.data*) *(.bss*) }} '
                       '/DISCARD/ : { *(.eh_frame*) *(.pdata*) *(.xdata*) } }')
-    definitions = {'material_capacity': 0x10df958, 'material_table': 0x10df960,
-                   'render_context': 0x810288, 'upload_buffer_view': 0xc4430,
-                   'iat_module': 0x7cb5f8, 'iat_proc': 0x7cb600,
-                   'iat_pid': 0x7cb590, 'iat_key': 0x7cb390, 'water_constants_return': 0x2091ad}
+    definitions = {'material_capacity': 0x10d7a58, 'material_table': 0x10d7a60,
+                   'render_context': 0x807260, 'upload_buffer_view': 0xcd600,
+                   'iat_module': 0x7c2f78, 'iat_proc': 0x7c2f80,
+                   'iat_pid': 0x7c2f10, 'iat_key': 0x7c2d10, 'water_constants_return': 0x202b2d}
     exe = temp/'payload.exe'
     command = [BIN/'ld.exe', '-mi386pep', '--image-base', '0', '-T', layout]
     for name, address in definitions.items():
@@ -177,7 +177,7 @@ def main():
     (args.output/'shader_patch.json').write_text(json.dumps(dict(schema=1,entries=patches),separators=(',',':'))+'\n',encoding='utf8')
     (args.output/'water.exe').write_bytes(exe)
     (args.output/'water.package').write_bytes(output)
-    report=dict(steam_build=26466613,base_exe_sha256=sha(base),base_shaders_sha256=sha(shaders),
+    report=dict(steam_build=26825502,base_exe_sha256=sha(base),base_shaders_sha256=sha(shaders),
                 output_exe_sha256=sha(exe),output_shaders_sha256=sha(output),
                 native_payload_sha256=sha((args.output/'native_payload.json').read_bytes()),
                 changed_entries=sorted(replacements),signed_dxv_passed=32,gameplay_validation=False)

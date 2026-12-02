@@ -10,9 +10,9 @@
 
 ## 说明 / Description
 
-版本 **0.1.1-test**，适用 **Order of the Sinking Star / Steam Build 26466613 / Windows x64**。仅为 `water_flow`、`water_ripple`、`water_simple`、`ocean_D` 四类水面添加细网格，32 个像素程序。**启动默认关闭，O 键切换**；长按不重复，失焦不响应，切回后需松开再按。
+版本 **0.1.1-test**，适用 **Order of the Sinking Star / Steam Build 26825502 / Windows x64**。仅为 `water_flow`、`water_ripple`、`water_simple`、`ocean_D` 四类水面添加细网格，32 个像素程序。**启动默认关闭，O 键切换**；长按不重复，失焦不响应，切回后需松开再按。
 
-Version **0.1.1-test** for **Order of the Sinking Star / Steam Build 26466613 / Windows x64**. Adds fine grid lines to four water-surface families: `water_flow`, `water_ripple`, `water_simple` and `ocean_D` (32 pixel programs). **Off at startup; O toggles it.** Holding does not repeat; unfocused input is ignored and held keys must be released after returning.
+Version **0.1.1-test** for **Order of the Sinking Star / Steam Build 26825502 / Windows x64**. Adds fine grid lines to four water-surface families: `water_flow`, `water_ripple`, `water_simple` and `ocean_D` (32 pixel programs). **Off at startup; O toggles it.** Holding does not repeat; unfocused input is ignored and held keys must be released after returning.
 
 本项目与尚未完成的“网格显示”mod 分开：不提供地面网格、水下地表增强格线或 I 键控制。四类水面之外的特殊水材质不在保证范围内。用户于 **2026-10-22** 确认开发聊天中安装的版本可正常使用，并与现有 mod 兼容；本发行包重建结果与该版本逐字节一致。
 

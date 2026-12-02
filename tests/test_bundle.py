@@ -146,6 +146,16 @@ class BundleTests(unittest.TestCase):
         self.call('uninstall')
         self.assertEqual(b.current_hashes(self.game), before)
 
+    def test_17_steam_update_with_leftover_outlines(self):
+        self.write_game({'outlines': self.final['outlines']})
+        before = b.current_hashes(self.game)
+        self.call('check')
+        self.assertEqual(b.current_hashes(self.game), before)
+        self.call('install')
+        self.assertEqual(b.current_hashes(self.game), self.expected)
+        self.call('uninstall')
+        self.assertEqual(b.current_hashes(self.game), before)
+
     def test_04_existing_complete_is_adopted(self):
         self.install_final_fixture()
         with patch.object(b, 'replace_from', side_effect=AssertionError('不应重写游戏')):

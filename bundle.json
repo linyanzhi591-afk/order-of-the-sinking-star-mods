@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "version": "1.2.0-test",
-  "steam_build": 26466613,
+  "version": "1.2.1-test",
+  "steam_build": 26825502,
   "mods": [
     {
       "id": "toggle-run",

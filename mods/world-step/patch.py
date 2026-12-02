@@ -17,17 +17,19 @@ MARKER = b'WORLDSTEP_V3\0'
 LEGACY_MARKER = b'WORLDSTEP_V1\0'
 REPEAT_MARKER = b'WORLDSTEP_V2\0'
 LEGACY_PAYLOAD_SHA = '9be7e35f37c0c8263544d3b9ed95e72fa55396dfb98533aa0de9b7770fe763e5'
-PAYLOAD_SHA = '6c80c0848bb21fa7b2467e5546b868794675d2cf5a85647195c8cead62bb93c5'
-BASE_HASHES = {'978b302fd0952e4ea8d869553aec875d9c635278a7d0f8cdb752f5a797a370aa': 'Build 26466613 原版',
-               '57537f8c57a5de22d6b684e6efc8ba7d0b0fab5b746306dd84d88c8e9d435e0c': 'Build 26466613 奔跑版',
-               'a66af9acaf0a83495956d1d93cffd7e9ec9a06503fee15942de3e49245a46305': 'Build 26466613 镜头版',
-               'd393f970d04d603a4cad6433d6085d0b609b119fab751f457a80eef546301e6f': 'Build 26466613 奔跑镜头版',
-               'f6c4e4133feed452b6a0f1cf7baf833adafe7dff223fc5b55ea40ee4e94afaa0': 'Build 26466613 描边版',
-               'a3b79111edc083e0e86709e503bee136010056b874c22752acb7e63ff32e3034': 'Build 26466613 奔跑描边版',
-               '4f46121b465819a83550c03270ba6c1c7a6f0cc907b0c0e36c1be97c14d6b873': 'Build 26466613 镜头描边版',
-               '27f88c99999221b81ae0bbab486ecb6e2b5a562bd5e655dc2a26ada9a55dc8da': 'Build 26466613 奔跑镜头描边版'}
-HOOKS = {0x26a5d2: ('world_delta_hook', bytes.fromhex('f30f11057e4a5a00')),
-         0x26c4a9: ('world_gate_hook', bytes.fromhex('0f837e020000'))}
+PAYLOAD_SHA = '64748fe5d3f1265fef4ce90941bf759143d68ddaeb439bc870796f95a500f82f'
+BASE_HASHES = {
+    '69ddb71fb6768a097f9bff204201f3a9ce960f1a325f5ed3a5c9160dc64a6ae8': 'Build 26825502 原版',
+    '2c7a28c397c831ced8bedbabe7ea7399d7bc13559be97f785437492142517a86': 'Build 26825502 奔跑版',
+    'a641f32fd79d8bafe88c00b95218d68f12466df1715251b9f4b5fe70085e2021': 'Build 26825502 镜头版',
+    '3b0f33f6a7e31cec735395eaba82f69c91c0568ed01140828c663a92898ea060': 'Build 26825502 奔跑镜头版',
+    '7f337056388981c97d06fa316e71a3337b4ea4364201a611bfe8daa27d32253a': 'Build 26825502 描边版',
+    '341000f2770e226ed9e77a77c58cd111c146664bdfd96a60a80f70ec04e411fa': 'Build 26825502 奔跑描边版',
+    '94f0dc84ca72ff13861bceb9af26cf0cf04ae67374f62698b462483f259548db': 'Build 26825502 镜头描边版',
+    'bd4688b64af255d306a4b5fa629dd729a7c0667d1bad9c9d356e0b07d6ea08e6': 'Build 26825502 奔跑镜头描边版',
+}
+HOOKS = {0x265392: ('world_delta_hook', bytes.fromhex('f30f1105760d5a00')),
+         0x26727d: ('world_gate_hook', bytes.fromhex('0f83d8020000'))}
 
 
 def sha(data):

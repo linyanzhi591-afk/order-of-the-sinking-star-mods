@@ -6,11 +6,11 @@ from pathlib import Path
 import struct
 
 ROOT = Path(__file__).resolve().parent
-WORLD_SHA = 'c635af4040c274360f4d7b3e6f8298fd14de99eb4d017c32f5b3e4f35a58a65b'
-SHADER_BASE_SHA = '249ca6aef40724dbc2d8d10ab9531216683d115db218f5997399b47ca0b7c07c'
-WATER_EXE_SHA = '0fc03103d88cd6221a683315a83e2d376475fda0120467b10e4507be7e6801b0'
-WATER_SHADER_SHA = '5d532815a792a0be2f50e20aa92c93f9ef077882a3e26d679864644d8717dc78'
-HOOK = 0x2091a2
+WORLD_SHA = 'd826a3a2be911de960be6b7724402e929d4e949824cda89752bff931ca778dab'
+SHADER_BASE_SHA = '51c1057180d021789223ffdfe6c2dfa3c08a8435f783bae5ee10ff8d73a3e071'
+WATER_EXE_SHA = '8d1f96755708789ed473cfb6b0071d667830d6fb695223f81dc59a7ef52d772e'
+WATER_SHADER_SHA = '42fcde271c37b23eb10b4944b134bedd9c3706a5be7820bd4a2e0154c66d470f'
+HOOK = 0x202b22
 BEFORE = bytes.fromhex('488b4e08488b8190020000')
 MARKER = b'WATER_ONLY_V1\0'
 
@@ -165,7 +165,7 @@ def decode(src):
 
 def native_payload():
     raw = (ROOT/'native_payload.json').read_bytes()
-    require(sha(raw) == '7e6ea34eb4d7bb9cedf9a31bce17b38424fe7de345e53d79262f481387663b38', '水面原生载荷校验失败')
+    require(sha(raw) == '814db36852ab3b1ce5de86eb34e07029bcec777521ca88ecafee532c68fa4951', '水面原生载荷校验失败')
     return json.loads(raw)
 
 
@@ -173,9 +173,9 @@ def shader_base(data):
     if sha(data) == SHADER_BASE_SHA:
         return data, False
     require(sha(data) == WATER_SHADER_SHA,
-            '着色器版本不匹配：本合集支持 Steam Build 26466613；游戏更新或其他补丁修改均会触发此检查，拒绝覆盖')
-    base = bytearray(data[:75767284])
-    struct.pack_into('<Q', base, 16, 75588700)
+            '着色器版本不匹配：本合集支持 Steam Build 26825502；游戏更新或其他补丁修改均会触发此检查，拒绝覆盖')
+    base = bytearray(data[:80255218])
+    struct.pack_into('<Q', base, 16, 80072370)
     base = bytes(base)
     require(sha(base) == SHADER_BASE_SHA, '水面着色器基础恢复失败')
     return base, True

@@ -12,9 +12,9 @@
 
 ## 说明 / Description
 
-适用游戏：**Order of the Sinking Star**，Steam Build **26466613**。发行版本：**0.1.1-test**。
+适用游戏：**Order of the Sinking Star**，Steam Build **26825502**。发行版本：**0.1.1-test**。
 
-Target: **Order of the Sinking Star**, Steam Build **26466613**. Release version: **0.1.1-test**.
+Target: **Order of the Sinking Star**, Steam Build **26825502**. Release version: **0.1.1-test**.
 
 降低选定装饰粒子：563 个环境发射器生成率减半，停止 75 个火焰附属发射器及 13 个光束附属发射器，并关闭所选光束附属突发发射。保留火焰、龙息、光束主体与独立光源。651 个发射器分布于 202 个资源条目，不是全局关闭粒子。
 

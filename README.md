@@ -1,22 +1,22 @@
 # 沉星之序 mod 导航与一键安装合集 / Order of the Sinking Star Mods
 
-> 因作者目前仍然在打一阶段，目前只确保能在一阶段可使用。
-> 该版本已适配 Steam Build 26466613；后续游戏更新仍可能导致失效。
+> 本版已完成离线验证，实机操作及各阶段画面待验收。
+> 该版本已适配 Steam Build 26825502；后续游戏更新仍可能导致失效。
 > mod 均由 AI 生成。
 >
-> The author is currently still playing Stage 1; usability is only assured for Stage 1 at present.
-> This release targets Steam Build 26466613; later game updates may break it.
+> This build has passed offline validation. Gameplay input and visuals still need in-game testing.
+> This release targets Steam Build 26825502; later game updates may break it.
 > All mods are AI-generated.
 
 中文为默认说明语言；各节附有英文。 / Chinese is the default; English accompanies each section.
 
 ## 说明 / Description
 
-这是六个独立 mod 的总导航和统一安装入口，适用于 **Windows x64 / Steam Build 26466613**。合集版本 **1.2.0-test**。下载一个 ZIP、完整解压后运行根目录 `install.cmd`，即可安装全部六项；包含独立水面网格显示，仍不包含尚未完成的通用网格显示 mod。
+这是六个独立 mod 的总导航和统一安装入口，适用于 **Windows x64 / Steam Build 26825502**。合集版本 **1.2.1-test**。下载一个 ZIP、完整解压后运行根目录 `install.cmd`，即可安装全部六项；包含独立水面网格显示，仍不包含尚未完成的通用网格显示 mod。
 
-This repository is the navigation hub and unified installer for six standalone mods targeting **Windows x64 / Steam Build 26466613**. Bundle version: **1.2.0-test**. Download one ZIP, extract it completely and run the root `install.cmd` to install all six. The standalone water grid is included; the unfinished general grid-display mod remains excluded.
+This repository is the navigation hub and unified installer for six standalone mods targeting **Windows x64 / Steam Build 26825502**. Bundle version: **1.2.1-test**. Download one ZIP, extract it completely and run the root `install.cmd` to install all six. The standalone water grid is included; the unfinished general grid-display mod remains excluded.
 
-发行 ZIP 将命名为 `order-of-the-sinking-star-mods-v1.2.0-test-build26466613.zip`；发布前可用随附的 SHA-256 清单核对。
+发行 ZIP 将命名为 `order-of-the-sinking-star-mods-v1.2.1-test-build26825502.zip`；发布前可用随附的 SHA-256 清单核对。
 
 | mod / Mod | 功能 / Function | 版本 / Version | 默认按键 / Default controls | 独立仓库 / Repository | 独立下载 / Download |
 | --- | --- | --- | --- | --- | --- |
@@ -27,9 +27,9 @@ This repository is the navigation hub and unified installer for six standalone m
 | 世界暂停与单步 / World Step | 暂停世界或按 33 毫秒逻辑步推进 / Pauses the world or advances 33 ms logic steps | 0.1.4-test | N 暂停/恢复，M 单步/长按连步 / N pause/resume; M step/hold to repeat | [仓库 / Repo](https://github.com/linyanzhi591-afk/order-of-the-sinking-star-world-step) | [下载 / Release](https://github.com/linyanzhi591-afk/order-of-the-sinking-star-world-step/releases/tag/v0.1.4-test) |
 | 水面网格显示 / Water Surface Grid | 仅四类水面细网格，启动默认关闭 / Fine grid on four water families, off at startup | 0.1.1-test | O；不提供 I 开关 / O; no I toggle | [仓库 / Repo](https://github.com/linyanzhi591-afk/order-of-the-sinking-star-water-surface-grid) | [下载 / Release](https://github.com/linyanzhi591-afk/order-of-the-sinking-star-water-surface-grid/releases/tag/v0.1.1-test) |
 
-现有独立仓库继续保留。各 mod 的详细限制、源码及独立安装说明也保留在 `mods/<名称>/README.md` 中。
+表中的独立下载链接指向历史发行版。Build 26825502 请使用本合集。各 mod 的详细限制及源码位于 `mods/<名称>/README.md` 中。
 
-The standalone repositories remain available. Detailed limitations, source and standalone instructions are also retained under `mods/<name>/README.md`.
+The standalone download links point to older releases. Use this bundle for Build 26825502. Individual limits and source are available under `mods/<name>/README.md`.
 
 ## 安装 / Installation
 
@@ -63,9 +63,9 @@ A fresh full installation needs approximately 1.1 GB for backups/staging and ano
 
 ### 从旧合集升级 / Upgrading from the old bundle
 
-从旧合集升级时，先在旧合集目录退出游戏并完成 `recover.cmd`（若有中断）和 `uninstall.cmd`，再将 **1.2.0-test** 解压到新目录安装。不要覆盖旧目录或将旧 `.bundle-state` 混入新版；新版会拒绝旧收据。
+Steam 已更新至 Build 26825502 后，退出游戏，将 **1.2.1-test** 解压到新目录安装，保留旧目录及其备份。安装器会识别游戏更新后残留的已知描边映射，并把实际安装前状态记录为卸载基线。
 
-When upgrading from an older bundle, first exit the game and finish recovery (if needed) and uninstallation in the old bundle folder. Extract **1.2.0-test** into a new folder. Do not overwrite the old folder or mix its `.bundle-state` into this version; old receipts are rejected.
+After Steam updates the game to Build 26825502, exit the game and extract **1.2.1-test** into a new folder. Keep the old folder and its backups. The installer recognizes the known leftover outline mapping and records the actual pre-installation state for uninstallation.
 
 ## 使用 / Usage
 
@@ -98,7 +98,7 @@ The bundle uses the listed default keys. Do not edit the vendored configurations
 
 Exit the game and run the root **`uninstall.cmd`**. The bundle validates the five current target files and its complete original snapshot, then restores the exact bytes from before bundle installation.
 
-**如果最初是原版，将移除全部六项；如果最初已单独安装部分或全部 mod，卸载会保留这些先前已有的 mod。** 已完整安装时重复运行 `install.cmd` 不重复写入、不替换首次基线。首次接管一个已完整安装五 mod 的目录，会保存该状态作为基线，因此卸载也会保留它们。重复卸载安全地不做任何游戏文件修改。
+**如果最初是原版，将移除全部六项；如果最初已单独安装部分或全部 mod，卸载会保留这些先前已有的 mod。** 已完整安装时重复运行 `install.cmd` 不重复写入、不替换首次基线。首次接管一个已完整安装六 mod 的目录，会保存该状态作为基线，因此卸载也会保留它们。重复卸载安全地不做任何游戏文件修改。
 
 **A pristine starting installation returns to the original game. Mods already present before bundle installation are preserved.** Repeating `install.cmd` on an active complete installation does not rewrite files or replace the original baseline. Adopting an already complete six-mod installation records that state as its baseline, so uninstallation retains those pre-existing mods. Repeated uninstallation is a safe no-op.
 
@@ -126,25 +126,25 @@ Move the hidden state directory together with the bundle. Without this installat
 
 ## 兼容性与已存在的 mod / Compatibility and existing mods
 
-- 只接受完整哈希验证通过的 Build 26466613。支持原版、当前奔跑/俯视/描边/粒子四项的全部 16 种子组合，以及已验证的世界单步和水面层组合。
+- 只接受完整哈希验证通过的 Build 26825502。支持原版、当前奔跑/俯视/描边/粒子四项的全部 16 种子组合，以及已验证的世界单步和水面层组合。
 - 俯视须为 0.2.0-test；描边和世界单步须使用当前版本及默认 P/N/M。更旧版本、部分损坏安装、未知资源修改和未完成的通用网格层会在写入前被拒绝。
 - 备份的是实际读到的完整初始状态。独立描边已安装时，安装器仅对严格匹配的当前资源执行可逆重建，并核对原版哈希和正向回放结果，无需附带原版资源。
 - 操作前和逐文件替换前均检查游戏进程，查询失败则停止。不会自动启动、关闭或控制游戏。操作期间请保持游戏关闭。
 
-- Only exact, verified Build 26466613 files are accepted. Supported inputs include the pristine game, all 16 subsets of the current toggle-run/camera/highlight/particle mods, plus the verified world-step and water-layer combinations.
+- Only exact, verified Build 26825502 files are accepted. Supported inputs include the pristine game, all 16 subsets of the current toggle-run/camera/highlight/particle mods, plus the verified world-step and water-layer combinations.
 - Camera must be 0.2.0-test; highlight and world-step must be the current versions with default P/N/M keys. Older versions, inconsistent installations, unknown resource edits and unfinished general-grid layers are rejected before writes.
 - The complete actual starting state is backed up. Already installed highlight resources are reversed only when they strictly match the current known output, and both original hashes and forward replay are checked; no original assets need to be distributed.
 - The game process is checked before the operation and before each replacement. A failed process query stops writes. The installer never starts, stops or controls the game. Keep the game closed throughout the operation.
 
 ## 验证边界 / Validation limits
 
-Build 26466613 的水面网格已重新编译、签名并通过离线 DXIL 与隔离机器码验证；尚未进行新版实机画面验收。
+Build 26825502 的水面网格已重新编译、签名并通过离线 DXIL 与隔离机器码验证；尚未进行新版实机画面验收。
 
-The Build 26466613 water grid was rebuilt, signed and passed offline DXIL and isolated machine-code checks; gameplay visuals on the new build have not yet been accepted.
+The Build 26825502 water grid was rebuilt, signed and passed offline DXIL and isolated machine-code checks; gameplay visuals on the new build have not yet been accepted.
 
-合集及三个 mod 保留 `test` 标记。隔离安装与恢复测试不能代替全关卡实机验收；第一阶段以外、特殊交互、实体手柄、实际画面及性能收益均不能由这些测试保证。世界暂停不保证冻结音乐、界面动画、纯渲染效果或独立真实时间计时器；低帧率会降低连步速度。
+合集及各测试版 mod 保留 `test` 标记。隔离安装与恢复测试不能代替全关卡实机验收；第一阶段以外、特殊交互、实体手柄、实际画面及性能收益均不能由这些测试保证。世界暂停不保证冻结音乐、界面动画、纯渲染效果或独立真实时间计时器；低帧率会降低连步速度。
 
-The bundle and three constituent mods retain their `test` labels. Isolated installation/recovery tests are not complete gameplay acceptance. They do not guarantee later stages, special interactions, physical controllers, actual visuals or performance gains. World pause may leave music, UI animations, rendering-only effects and independent real-time timers running; low frame rates slow step repetition.
+The bundle and its test-version mods retain their `test` labels. Isolated installation/recovery tests are not complete gameplay acceptance. They do not guarantee later stages, special interactions, physical controllers, actual visuals or performance gains. World pause may leave music, UI animations, rendering-only effects and independent real-time timers running; low frame rates slow step repetition.
 
 具体发行验证见 [VALIDATION.md](VALIDATION.md)。发行包不包含完整游戏 exe、原版资源、存档、本机备份、临时测试文件或独立仓库旧 Git 历史。`mods/` 中保留的网格兼容模块是原发行版的必需依赖，不是网格 mod 的安装入口。
 

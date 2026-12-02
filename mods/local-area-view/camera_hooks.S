@@ -71,10 +71,10 @@ hook_begin:
 hook_end:
     /* 原函数内部 RSP 为 0 mod 16。 */
     save
-    /* Build 26466613 的帧末 state 位于 r13。 */
-    mov rcx, r13
+    /* Build 26825502 的帧末 state 位于 r12。 */
+    mov rcx, r12
     call frame_end
     restore
-    mov rax, QWORD PTR [r13]
+    mov rax, QWORD PTR [r12]
     add rax, -5
     jmp return_end

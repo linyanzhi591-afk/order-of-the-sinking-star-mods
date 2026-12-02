@@ -1,16 +1,16 @@
 {
   "name": "水面网格显示",
   "version": "0.1.1-test",
-  "steam_build": 26466613,
+  "steam_build": 26825502,
   "key": "O",
   "initial_enabled": false,
   "ground_grid": false,
   "I_control": false,
   "runtime_files_sha256": {
-    "patch.py": "20d104f2d3ed7b2a57575cfa900daec855f45e209220b6ca57d7e7720ba90ce5",
+    "patch.py": "fa7f92289f413bfe1ed8808e41d1b0582ca1d2536a7f71ca8cec2b7c603b8825",
     "transaction.py": "77842e3499ba3de0f23c6416c6db65134a642e997b5ae447fc1b27a8422b00e0",
-    "native_payload.json": "7e6ea34eb4d7bb9cedf9a31bce17b38424fe7de345e53d79262f481387663b38",
-    "shader_patch.json": "e518b309734eca4984865f6fa1ff6a96937e1ad3dfd56193c49c1da9de98d439",
+    "native_payload.json": "814db36852ab3b1ce5de86eb34e07029bcec777521ca88ecafee532c68fa4951",
+    "shader_patch.json": "3469f70dbdcb65c12e5e47ab0cf3e57dc48f2669e175367f7677e8c3c3ad19e6",
     "manager.py": "a4879f2a22224e7c667274138ef82c6fd06b8fd99f11aba4f8fb657850ae5b3d"
   },
   "gameplay_validation": false

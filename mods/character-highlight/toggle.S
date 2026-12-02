@@ -18,10 +18,11 @@ hook_outline:
     movups [rsp+0x60], xmm4
     movups [rsp+0x70], xmm5
     mov rcx, [rsi+0x88]
-    /* 新版原材质指针位于保存前的 rcx。 */
-    mov rdx, [rsp+0xa8]
+    /* 原帧 [rsp+0xf0] 保存本次描边材质。保存现场后栈下移了 0xc0。 */
+    mov rdx, [rsp+0x1b0]
     call select_outline
-    mov [rsp+0xa8], rax
+    /* 原代码在此处重新加载 r15，后续描边绘制继续使用它。 */
+    mov r15, rax
     movups xmm0, [rsp+0x20]
     movups xmm1, [rsp+0x30]
     movups xmm2, [rsp+0x40]

@@ -8,13 +8,13 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent
 GAME = Path(r'D:\Program Files (x86)\Steam\steamapps\common\Order of the Sinking Star')
-ORIGINAL_SHA = '978b302fd0952e4ea8d869553aec875d9c635278a7d0f8cdb752f5a797a370aa'
-RUN_SHA = '57537f8c57a5de22d6b684e6efc8ba7d0b0fab5b746306dd84d88c8e9d435e0c'
+ORIGINAL_SHA = '69ddb71fb6768a097f9bff204201f3a9ce960f1a325f5ed3a5c9160dc64a6ae8'
+RUN_SHA = '2c7a28c397c831ced8bedbabe7ea7399d7bc13559be97f785437492142517a86'
 PAYLOAD_PATH = ROOT / 'camera_payload.json'
-PAYLOAD_SHA = 'd83c6a0ff780d36662ae68f4ba55c1b26981f54bcc8d0de13fac10bc4fbffbda'
+PAYLOAD_SHA = '2d5b8f73939c18e0500874c1d5f7bea97ef2be4682618d474ad12027f507864f'
 LEGACY_PAYLOAD_PATH = ROOT / 'camera_payload_v4.json'
 LEGACY_PAYLOAD_SHA = 'd18571355195603fd8280faaf859fab6dc963b088159bcfdd975864c5ab44328'
-BASE_SIZE = 12370944
+BASE_SIZE = 12344832
 
 
 def split_extras(data):
@@ -79,12 +79,12 @@ def jump(source, target):
 
 def definitions(version=9):
     if version != 9:
-        raise ValueError('Build 26466613 仅支持本合集重建的镜头载荷')
+        raise ValueError('Build 26825502 仅支持本合集重建的镜头载荷')
     symbols = payload(version)['symbols']
     return [
-        (0x248800, bytes.fromhex('415741564154'), jump(0x248800, symbols['hook_toggle'])+b'\x90'),
-        (0x2657c0, bytes.fromhex('415741564155'), jump(0x2657c0, symbols['hook_begin'])+b'\x90'),
-        (0x27f7c6, bytes.fromhex('498b45004883c0fb'), jump(0x27f7c6, symbols['hook_end'])+b'\x90'*3),
+        (0x241fc0, bytes.fromhex('415741564154'), jump(0x241fc0, symbols['hook_toggle'])+b'\x90'),
+        (0x260910, bytes.fromhex('415741564155'), jump(0x260910, symbols['hook_begin'])+b'\x90'),
+        (0x279847, bytes.fromhex('498b04244883c0fb'), jump(0x279847, symbols['hook_end'])+b'\x90'*3),
     ]
 
 
@@ -116,12 +116,12 @@ def transform(data, enable, version=9):
                                  section['name'].encode(), virtual_size, section['rva'],
                                  rawsize, offset, 0, 0, 0, 0, section['flags'])
             struct.pack_into('<H', result, 0x7E, 11)
-            struct.pack_into('<I', result, 0xC8, 0x114b000)
+            struct.pack_into('<I', result, 0xC8, 0x1144000)
         else:
             result = result[:BASE_SIZE]
             result[0x2C0:0x338] = bytes(120)
             struct.pack_into('<H', result, 0x7E, 8)
-            struct.pack_into('<I', result, 0xC8, 0x1147000)
+            struct.pack_into('<I', result, 0xC8, 0x1140000)
     return bytes(result)
 
 

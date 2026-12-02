@@ -20,14 +20,14 @@ def build():
                             str(ROOT/name), '-o', str(tmp/(name+'.o'))], check=True)
         exe = tmp/'payload.exe'
         subprocess.run([str(BIN/'ld.exe'), '-mi386pep', '--image-base', '0',
-                        '--section-start', '.text=0x1147000',
-                        '--section-start', '.data=0x1149000',
-                        '--section-start', '.rdata=0x114a000',
-                        '--defsym', 'game_state=0xb744d0',
-                        '--defsym', 'return_begin=0x2657c6',
-                        '--defsym', 'return_end=0x27f7ce',
-                        '--defsym', 'return_toggle=0x248806',
-                        '--defsym', 'current_level=0x2e7b20',
+                        '--section-start', '.text=0x1140000',
+                        '--section-start', '.data=0x1142000',
+                        '--section-start', '.rdata=0x1143000',
+                        '--defsym', 'game_state=0xb6cd58',
+                        '--defsym', 'return_begin=0x260916',
+                        '--defsym', 'return_end=0x27984f',
+                        '--defsym', 'return_toggle=0x241fc6',
+                        '--defsym', 'current_level=0x2e3710',
                         '--entry', 'hook_toggle', '--disable-auto-import',
                         str(tmp/'camera_hooks.S.o'), str(tmp/'camera_view.c.o'),
                         '-o', str(exe)], check=True)

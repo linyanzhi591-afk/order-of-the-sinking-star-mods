@@ -18,15 +18,15 @@ def build():
         for source in ('toggle.c', 'toggle.S'):
             subprocess.run([str(BIN/'gcc.exe'), '-c', '-O2', '-mcmodel=small', '-ffreestanding', '-fno-stack-protector',
                 '-fno-asynchronous-unwind-tables', '-fno-ident', str(ROOT/source), '-o', str(tmp/(source+'.o'))], check=True)
-        for rva in (0x1147000, 0x114b000):
+        for rva in (0x1140000, 0x1144000):
             script = tmp/'layout.ld'
             script.write_text(f'SECTIONS {{ .text {rva:#x} : {{ *(.text*) *(.rdata*) }} .data {rva+0x2000:#x} : {{ *(.data*) *(.bss*) }} /DISCARD/ : {{ *(.eh_frame*) *(.pdata*) *(.xdata*) }} }}')
             exe = tmp/'payload.exe'
             subprocess.run([str(BIN/'ld.exe'), '-mi386pep', '--image-base', '0', '-T', str(script),
-                '--defsym', 'material_capacity=0x10df938', '--defsym', 'material_table=0x10df960',
-                '--defsym', 'iat_module=0x7cb5f8', '--defsym', 'iat_proc=0x7cb600',
-                '--defsym', 'iat_pid=0x7cb590', '--defsym', 'iat_key=0x7cb390',
-                '--defsym', 'return_outline=0x3d3568', '--entry', 'hook_outline', '--disable-auto-import',
+                '--defsym', 'material_capacity=0x10d7a38', '--defsym', 'material_table=0x10d7a60',
+                '--defsym', 'iat_module=0x7c2f78', '--defsym', 'iat_proc=0x7c2f80',
+                '--defsym', 'iat_pid=0x7c2f10', '--defsym', 'iat_key=0x7c2d10',
+                '--defsym', 'return_outline=0x3cc572', '--entry', 'hook_outline', '--disable-auto-import',
                 str(tmp/'toggle.c.o'), str(tmp/'toggle.S.o'), '-o', str(exe)], check=True)
             b = exe.read_bytes(); pe = struct.unpack_from('<I', b, 60)[0]
             assert struct.unpack_from('<II', b, pe+24+112+5*8) == (0, 0)

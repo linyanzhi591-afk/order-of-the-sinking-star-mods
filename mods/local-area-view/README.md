@@ -12,9 +12,9 @@
 
 ## 说明 / Description
 
-适用游戏：**Order of the Sinking Star**，Steam Build **26466613**。发行版本：**0.2.0-test**。
+适用游戏：**Order of the Sinking Star**，Steam Build **26825502**。发行版本：**0.2.0-test**。
 
-Target: **Order of the Sinking Star**, Steam Build **26466613**. Release version: **0.2.0-test**.
+Target: **Order of the Sinking Star**, Steam Build **26825502**. Release version: **0.2.0-test**.
 
 按 Q 或手柄右摇杆按下切换俯视，再按一次恢复。原生支持俯视的关卡沿用原版行为；为受限关卡提供新镜头，距离拉远 17%，画面向下偏移可视高度 6%，保持水平朝向与视野角。切换关卡或按 Tab 进入原生远距离模式时退出，不保证整张地图都可见。
 

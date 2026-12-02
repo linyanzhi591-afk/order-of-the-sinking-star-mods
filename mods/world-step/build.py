@@ -9,9 +9,9 @@ import tempfile
 
 ROOT = Path(__file__).resolve().parent
 BIN = Path(r'C:\Program Files (x86)\mingw64\bin')
-SYMBOLS = dict(iat_module=0x7cb5f8, iat_proc=0x7cb600, iat_pid=0x7cb590,
-               iat_key=0x7cb390, native_step=0x80d190, game_delta=0x80f058,
-               delta_return=0x26a5da, positive_loop=0x26c72d, after_loop=0x26c4af)
+SYMBOLS = dict(iat_module=0x7c2f78, iat_proc=0x7c2f80, iat_pid=0x7c2f10,
+               iat_key=0x7c2d10, native_step=0x8041d8, game_delta=0x806110,
+               delta_return=0x26539a, positive_loop=0x26755b, after_loop=0x267283)
 
 def build():
     variants = {}
@@ -21,7 +21,7 @@ def build():
             subprocess.run([str(BIN/'gcc.exe'), '-c', '-O2', '-mcmodel=small', '-ffreestanding',
                             '-fno-stack-protector', '-fno-asynchronous-unwind-tables', '-fno-ident',
                             str(ROOT/source), '-o', str(tmp/(source+'.o'))], check=True)
-        for rva in (0x1147000, 0x114a000, 0x114b000, 0x114e000):
+        for rva in (0x1140000, 0x1143000, 0x1144000, 0x1147000):
             script = tmp/'layout.ld'
             script.write_text(f'SECTIONS {{ .text {rva:#x} : {{ *(.text*) *(.rdata*) }} .data {rva+0x2000:#x} : {{ *(.data*) *(.bss*) }} /DISCARD/ : {{ *(.eh_frame*) *(.pdata*) *(.xdata*) }} }}')
             exe = tmp/'payload.exe'

@@ -1,7 +1,7 @@
 {
   "name": "世界暂停与单步",
   "version": "0.1.4-test",
-  "steam_build": 26466613,
+  "steam_build": 26825502,
   "pause_key": "N",
   "step_key": "M",
   "step_seconds": 0.033,
@@ -11,13 +11,13 @@
   "step_kind": "一次原生可变步长逻辑更新，采用原生上限作为单步时长",
   "startup_paused": false,
   "hooks_rva": [
-    "0x26a5d2",
-    "0x26c4a9"
+    "0x265392",
+    "0x26727d"
   ],
-  "payload_sha256": "6c80c0848bb21fa7b2467e5546b868794675d2cf5a85647195c8cead62bb93c5",
-  "latest_verified_base_sha256": "27f88c99999221b81ae0bbab486ecb6e2b5a562bd5e655dc2a26ada9a55dc8da",
-  "latest_verified_combination": "奔跑＋俯视 v0.1.9＋高亮 P；粒子与水面资源独立",
+  "payload_sha256": "64748fe5d3f1265fef4ce90941bf759143d68ddaeb439bc870796f95a500f82f",
+  "latest_verified_base_sha256": "bd4688b64af255d306a4b5fa629dd729a7c0667d1bad9c9d356e0b07d6ea08e6",
+  "latest_verified_combination": "奔跑、俯视与彩色描边",
   "installation_order": "最后安装；变更其他 mod 前先卸载本 mod",
-  "validation": "六组测试通过，包含98毫秒不连发、99毫秒触发、后续33毫秒间隔、松开重置及两种旧版升级；已安装，映像加载及资源哈希通过；实机待验收",
+  "validation": "Build 26825502 原生钩子与程序组合离线验证，实机待验收",
   "initial_repeat_delay_seconds": 0.099
 }
